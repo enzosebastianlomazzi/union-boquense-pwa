@@ -4,12 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Unión Boquense | Agrupación Humorística Coral y Musical</title>
-  <link rel="manifest" href="./manifest.json">
-  <meta name="theme-color" content="#ea580c">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="Unión Boquense">
-  <link rel="apple-touch-icon" href="./icon-192.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,13 +13,13 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: #fffbf5 !important;
       color: #000000 !important;
-      font-size: 46px !important;
+      font-size: clamp(19px, 4.4vw, 32px) !important;
       line-height: 1.45 !important;
       overflow-x: hidden;
-      padding-bottom: 165px;
+      padding-bottom: 130px;
     }
     p, li, pre, input, select, textarea, label {
-      font-size: 46px !important;
+      font-size: clamp(19px, 4.4vw, 32px) !important;
       line-height: 1.45 !important;
       color: #000000 !important;
     }
@@ -47,17 +41,18 @@
       background-color: #ffffff !important;
       color: #000000 !important;
       border: 3px solid #fb923c !important;
-      border-radius: 24px !important;
+      border-radius: 22px !important;
     }
     .boton-cinco-app {
       background-color: #ffffff !important;
       color: #000000 !important;
-      border: 3px solid #ea580c !important;
-      border-radius: 18px !important;
-      min-height: 86px !important;
+      border: 2.5px solid #ea580c !important;
+      border-radius: 14px !important;
+      min-height: 64px !important;
       min-width: 0 !important;
-      padding: 10px 10px !important;
-      font-size: 23px !important;
+      width: 100%;
+      padding: 6px 4px !important;
+      font-size: clamp(11px, 2.75vw, 17px) !important;
       font-weight: 800 !important;
       line-height: 1.15 !important;
       white-space: nowrap;
@@ -71,13 +66,14 @@
       transform: translateY(-1px);
     }
     .boton-inferior-medido {
-      min-height: 102px !important;
+      min-height: 76px !important;
       min-width: 0 !important;
-      padding: 12px 10px !important;
-      font-size: 24px !important;
+      width: 100%;
+      padding: 8px 6px !important;
+      font-size: clamp(12px, 3.1vw, 18px) !important;
       font-weight: 800 !important;
       line-height: 1.15 !important;
-      border-radius: 18px !important;
+      border-radius: 14px !important;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -86,11 +82,11 @@
       background-color: #ea580c !important;
       color: #ffffff !important;
       border: 3px solid #7c2d12 !important;
-      border-radius: 18px !important;
-      min-height: 76px !important;
+      border-radius: 16px !important;
+      min-height: 54px !important;
       min-width: 0 !important;
-      padding: 12px 20px !important;
-      font-size: 26px !important;
+      padding: 10px 16px !important;
+      font-size: clamp(15px, 3.6vw, 22px) !important;
       font-weight: 800 !important;
       line-height: 1.2 !important;
       display: inline-flex;
@@ -107,17 +103,17 @@
       background-color: #ffedd5 !important;
       color: #000000 !important;
       border: 3px solid #9a3412 !important;
-      border-radius: 18px !important;
-      min-height: 72px !important;
+      border-radius: 16px !important;
+      min-height: 52px !important;
       min-width: 0 !important;
-      padding: 10px 16px !important;
-      font-size: 24px !important;
+      padding: 8px 12px !important;
+      font-size: clamp(14px, 3.4vw, 20px) !important;
       font-weight: 800 !important;
       line-height: 1.2 !important;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 6px;
       text-decoration: none;
     }
     .btn-suave:hover {
@@ -125,10 +121,10 @@
       color: #000000 !important;
     }
     .btn-cancionero {
-      min-height: 90px !important;
-      padding: 16px 26px !important;
-      font-size: 32px !important;
-      border-radius: 22px !important;
+      min-height: 60px !important;
+      padding: 10px 16px !important;
+      font-size: clamp(15px, 3.8vw, 24px) !important;
+      border-radius: 16px !important;
     }
     .pulsado-activo {
       background-color: #15803d !important;
@@ -138,12 +134,12 @@
     .texto-leido {
       background-color: #f0fdf4 !important;
       border: 3px solid #22c55e !important;
-      border-radius: 22px !important;
-      padding: 22px !important;
+      border-radius: 20px !important;
+      padding: 18px !important;
     }
     .escudo-app-grande {
-      width: 210px;
-      height: 210px;
+      width: clamp(140px, 36vw, 210px);
+      height: clamp(140px, 36vw, 210px);
       border-radius: 9999px;
       overflow: hidden;
       display: flex;
@@ -160,8 +156,8 @@
       display: block;
     }
     .escudo-app-chico {
-      width: 64px;
-      height: 64px;
+      width: 48px;
+      height: 48px;
       border-radius: 9999px;
       overflow: hidden;
       display: flex;
@@ -177,17 +173,17 @@
       display: block;
     }
     .seccion-destacada {
-      scroll-margin-top: 265px;
+      scroll-margin-top: 175px;
     }
     #letraCancionActiva {
-      font-size: 46px !important;
+      font-size: clamp(19px, 4.4vw, 32px) !important;
       line-height: 1.5 !important;
       width: 100%;
       max-width: none !important;
       color: #000000 !important;
     }
     #letraCancionActiva.letra-cancion-grande {
-      font-size: 68px !important;
+      font-size: clamp(26px, 6vw, 46px) !important;
       line-height: 1.48 !important;
     }
     #modalReserva .caja-modal-medida,
@@ -197,43 +193,43 @@
     #modalReserva .caja-modal-medida input,
     #modalReserva .caja-modal-medida select,
     #modalReserva .caja-modal-medida textarea {
-      font-size: 30px !important;
+      font-size: clamp(17px, 4vw, 24px) !important;
       line-height: 1.38 !important;
       color: #000000 !important;
     }
     #modalReserva .caja-modal-medida h3 {
-      font-size: 42px !important;
+      font-size: clamp(24px, 5.5vw, 36px) !important;
       line-height: 1.2 !important;
     }
     #modalReserva .caja-modal-medida .subtitulo-modal {
-      font-size: 24px !important;
+      font-size: clamp(13px, 3vw, 18px) !important;
       line-height: 1.25 !important;
     }
     #modalReserva .caja-modal-medida input,
     #modalReserva .caja-modal-medida select,
     #modalReserva .caja-modal-medida textarea {
-      min-height: 68px !important;
-      padding: 14px 16px !important;
-      border-width: 3px !important;
-      border-radius: 16px !important;
+      min-height: 52px !important;
+      padding: 10px 14px !important;
+      border-width: 2.5px !important;
+      border-radius: 14px !important;
     }
     #modalReserva .caja-modal-medida .btn-naranja,
     #modalReserva .caja-modal-medida .btn-suave {
-      min-height: 68px !important;
-      padding: 14px 24px !important;
-      font-size: 28px !important;
+      min-height: 52px !important;
+      padding: 10px 18px !important;
+      font-size: clamp(16px, 3.8vw, 22px) !important;
     }
   </style>
 </head>
 <body class="min-h-screen bg-[#fffbf5] text-[#000000]">
   <header class="fixed top-0 left-0 right-0 z-40 barra-fija-superior shadow-sm">
-    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5 flex flex-col gap-2">
+    <div class="max-w-6xl mx-auto px-2.5 sm:px-5 py-2 flex flex-col gap-1.5">
       <div class="flex items-center justify-between gap-2">
-        <a href="#" data-sonido-btn class="flex items-center gap-2.5 min-w-0 text-[#000000] no-underline">
+        <a href="#" data-sonido-btn class="flex items-center gap-2 min-w-0 text-[#000000] no-underline">
           <span class="escudo-app-chico shrink-0">
-            <img class="escudo-union" src="./icon-192.png" alt="Logo Unión Boquense" />
+            <img class="escudo-union" src="./icon-512.png" alt="Logo Unión Boquense" />
           </span>
-          <span class="font-extrabold text-[#000000] truncate" style="font-size: 34px; line-height: 1.15;">
+          <span class="font-extrabold text-[#000000] truncate" style="font-size: clamp(18px, 4.6vw, 30px); line-height: 1.15;">
             Unión Boquense
           </span>
         </a>
@@ -243,7 +239,7 @@
           class="btn-suave shrink-0 cursor-pointer"
           aria-pressed="true"
         >
-          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
@@ -252,9 +248,9 @@
         </button>
       </div>
 
-      <nav aria-label="Accesos principales" class="grid grid-cols-5 gap-1.5 sm:gap-2.5 w-full">
-        <a href="#cancionero" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
-          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <nav aria-label="Accesos principales" class="grid grid-cols-5 gap-1 sm:gap-2.5 w-full">
+        <a href="#cancionero" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-0.5 no-underline">
+          <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M9 18V5l12-2v13"></path>
             <circle cx="6" cy="18" r="3"></circle>
             <circle cx="18" cy="16" r="3"></circle>
@@ -262,31 +258,31 @@
           <span>Cancionero</span>
         </a>
 
-        <a href="#videos" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
-          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <a href="#videos" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-0.5 no-underline">
+          <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polygon points="5 3 19 12 5 21 5 3"></polygon>
           </svg>
           <span>Videos</span>
         </a>
 
-        <a href="#sede" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
-          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <a href="#sede" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-0.5 no-underline">
+          <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
             <circle cx="12" cy="10" r="3"></circle>
           </svg>
           <span>Sede</span>
         </a>
 
-        <a href="#origenes" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
-          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <a href="#origenes" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-0.5 no-underline">
+          <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
             <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
           </svg>
           <span>Orígenes</span>
         </a>
 
-        <button type="button" id="btnAbrirModalSuperior" class="boton-cinco-app flex flex-col items-center justify-center gap-1 cursor-pointer">
-          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <button type="button" id="btnAbrirModalSuperior" class="boton-cinco-app flex flex-col items-center justify-center gap-0.5 cursor-pointer">
+          <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
             <circle cx="8.5" cy="7" r="4"></circle>
             <line x1="20" y1="8" x2="20" y2="14"></line>
@@ -298,29 +294,29 @@
     </div>
   </header>
 
-  <div class="h-[250px]"></div>
+  <div class="h-[145px]"></div>
 
-  <section class="portada-app py-7 px-4">
+  <section class="portada-app py-6 px-4">
     <div class="max-w-5xl mx-auto flex flex-col items-center text-center gap-3">
       <div class="escudo-app-grande">
         <img class="escudo-union" src="./icon-512.png" alt="Logo Unión Boquense" />
       </div>
-      <h1 class="font-extrabold tracking-tight text-[#000000]" style="font-size: 64px; line-height: 1.1;">
+      <h1 class="font-extrabold tracking-tight text-[#000000]" style="font-size: clamp(32px, 8vw, 56px); line-height: 1.1;">
         UNIÓN BOQUENSE
       </h1>
-      <p class="font-bold text-[#000000]" style="font-size: 36px; line-height: 1.3;">
+      <p class="font-bold text-[#000000]" style="font-size: clamp(16px, 4vw, 28px); line-height: 1.3;">
         AGRUPACIÓN HUMORÍSTICA CORAL Y MUSICAL
       </p>
     </div>
   </section>
 
-  <main class="space-y-6 py-4">
-    <section id="raices" class="seccion-destacada px-4">
-      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
-        <div class="flex flex-wrap items-center justify-between gap-4">
+  <main class="space-y-5 py-4">
+    <section id="raices" class="seccion-destacada px-3 sm:px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-5 sm:p-8 flex flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Raíces</h2>
-            <span id="badgeRaices" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 34px;">Leído ✓</span>
+            <h2 class="font-extrabold text-[#000000]" style="font-size: clamp(28px, 6.5vw, 46px); line-height: 1.15;">Raíces</h2>
+            <span id="badgeRaices" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 20px;">Leído ✓</span>
           </div>
           <button
             type="button"
@@ -332,7 +328,7 @@
             Expandir texto
           </button>
         </div>
-        <div id="panelRaices" data-leido-box class="hidden space-y-5">
+        <div id="panelRaices" data-leido-box class="hidden space-y-4">
           <p>
             Unión Boquense cuida y transmite la memoria viva del barrio de La Boca a través de las canciones que quedaron en la voz de los vecinos, en cuadernos, en grabaciones antiguas y en el afecto de cada generación.
           </p>
@@ -343,12 +339,12 @@
       </div>
     </section>
 
-    <section id="origenes" class="seccion-destacada px-4">
-      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
-        <div class="flex flex-wrap items-center justify-between gap-4">
+    <section id="origenes" class="seccion-destacada px-3 sm:px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-5 sm:p-8 flex flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Orígenes</h2>
-            <span id="badgeOrigenes" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 34px;">Leído ✓</span>
+            <h2 class="font-extrabold text-[#000000]" style="font-size: clamp(28px, 6.5vw, 46px); line-height: 1.15;">Orígenes</h2>
+            <span id="badgeOrigenes" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 20px;">Leído ✓</span>
           </div>
           <button
             type="button"
@@ -360,7 +356,7 @@
             Expandir texto
           </button>
         </div>
-        <div id="panelOrigenes" data-leido-box class="hidden space-y-5">
+        <div id="panelOrigenes" data-leido-box class="hidden space-y-4">
           <p>
             <strong>Unión Boquense:</strong> Agrupación humorística, coral y musical nacida en la década de los 80 y vuelta a encender con fuerza en 2018 para recuperar el patrimonio musical de La Boca, con presentaciones en corsos, encuentros barriales y ciclos culturales como la Noche de los Museos en La Boca.
           </p>
@@ -377,12 +373,12 @@
       </div>
     </section>
 
-    <section id="compas" class="seccion-destacada px-4">
-      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
-        <div class="flex flex-wrap items-center justify-between gap-4">
+    <section id="compas" class="seccion-destacada px-3 sm:px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-5 sm:p-8 flex flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Compás</h2>
-            <span id="badgeCompas" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 34px;">Leído ✓</span>
+            <h2 class="font-extrabold text-[#000000]" style="font-size: clamp(28px, 6.5vw, 46px); line-height: 1.15;">Compás</h2>
+            <span id="badgeCompas" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 20px;">Leído ✓</span>
           </div>
           <button
             type="button"
@@ -394,7 +390,7 @@
             Expandir texto
           </button>
         </div>
-        <div id="panelCompas" data-leido-box class="hidden space-y-5">
+        <div id="panelCompas" data-leido-box class="hidden space-y-4">
           <p>
             En el sonido característico se destacaban <strong>bandoneones y acordeones</strong> en la percusión, acompañados de <strong>tilines, zambombas y martillos</strong>. La zambomba —tambor de fricción de raíz afro-atlántica arraigado en fiestas populares hispanas y traído y recreado con el bagaje festivo e inmigrante— junto con los martillos y los tilines formaron parte de la percusión callejera y festiva que los inmigrantes y vecinos hicieron propia en corsos y celebraciones del barrio.
           </p>
@@ -405,12 +401,12 @@
       </div>
     </section>
 
-    <section id="picardia" class="seccion-destacada px-4">
-      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
-        <div class="flex flex-wrap items-center justify-between gap-4">
+    <section id="picardia" class="seccion-destacada px-3 sm:px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-5 sm:p-8 flex flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Picardía</h2>
-            <span id="badgePicardia" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 34px;">Leído ✓</span>
+            <h2 class="font-extrabold text-[#000000]" style="font-size: clamp(28px, 6.5vw, 46px); line-height: 1.15;">Picardía</h2>
+            <span id="badgePicardia" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 20px;">Leído ✓</span>
           </div>
           <button
             type="button"
@@ -422,7 +418,7 @@
             Expandir texto
           </button>
         </div>
-        <div id="panelPicardia" data-leido-box class="hidden space-y-5">
+        <div id="panelPicardia" data-leido-box class="hidden space-y-4">
           <p>
             Coplas, parodias y cuadros humorísticos de barrio que retratan con chispa la vida cotidiana, los precios, los amores, los corsos y las costumbres compartidas en La Boca.
           </p>
@@ -430,19 +426,19 @@
       </div>
     </section>
 
-    <section id="cancionero" class="seccion-destacada px-4">
+    <section id="cancionero" class="seccion-destacada px-3 sm:px-4">
       <div id="tarjetaCancionero" class="max-w-6xl mx-auto tarjeta-app overflow-hidden">
-        <div class="portada-app px-6 py-7 flex flex-col gap-5">
-          <div class="flex flex-wrap items-center justify-between gap-4">
+        <div class="portada-app px-5 py-6 flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <span class="font-extrabold uppercase tracking-wider text-[#000000]" style="font-size: 32px;">
+              <span class="font-extrabold uppercase tracking-wider text-[#000000]" style="font-size: clamp(15px, 3.6vw, 22px);">
                 20 Canciones
               </span>
-              <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">
+              <h2 class="font-extrabold text-[#000000]" style="font-size: clamp(28px, 6.5vw, 46px); line-height: 1.15;">
                 Cancionero
               </h2>
             </div>
-            <div class="flex flex-wrap items-center gap-4">
+            <div class="flex flex-wrap items-center gap-2.5">
               <button type="button" id="btnTamanoLetra" class="btn-suave btn-cancionero cursor-pointer">
                 Letra grande
               </button>
@@ -456,26 +452,26 @@
             type="search"
             id="buscarCancion"
             placeholder="Buscar canción..."
-            class="w-full rounded-2xl bg-white text-[#000000] placeholder-stone-600 border-3 border-[#7c2d12] px-5 py-4 font-semibold focus:outline-none focus:border-[#ea580c]"
+            class="w-full rounded-2xl bg-white text-[#000000] placeholder-stone-600 border-2 border-[#7c2d12] px-4 py-3 font-semibold focus:outline-none focus:border-[#ea580c]"
           />
         </div>
 
-        <div class="flex flex-col gap-6 p-6 sm:p-8">
-          <div id="bloqueListaTemas" class="rounded-2xl bg-[#fff7ed] border-3 border-[#fed7aa] p-5 flex flex-col gap-4">
-            <div class="flex flex-wrap items-center justify-between gap-3">
-              <span class="font-extrabold uppercase tracking-wider text-[#000000]" style="font-size: 40px;">Temas</span>
-              <span id="contadorCanciones" class="font-extrabold px-4 py-1.5 rounded-2xl bg-[#fed7aa] text-[#000000] border-3 border-[#ea580c]" style="font-size: 30px;"></span>
+        <div class="flex flex-col gap-5 p-5 sm:p-8">
+          <div id="bloqueListaTemas" class="rounded-2xl bg-[#fff7ed] border-2 border-[#fed7aa] p-4 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-extrabold uppercase tracking-wider text-[#000000]" style="font-size: clamp(18px, 4.2vw, 26px);">Temas</span>
+              <span id="contadorCanciones" class="font-extrabold px-3 py-1 rounded-xl bg-[#fed7aa] text-[#000000] border-2 border-[#ea580c]" style="font-size: clamp(14px, 3.3vw, 20px);"></span>
             </div>
-            <div id="listaCanciones" class="flex flex-col gap-3 max-h-[420px] overflow-y-auto pr-1"></div>
+            <div id="listaCanciones" class="flex flex-col gap-2 max-h-[380px] overflow-y-auto pr-1"></div>
           </div>
 
-          <div class="flex flex-col gap-5 pt-2">
-            <div class="flex flex-col gap-4 pb-5 border-b-3 border-[#fed7aa]">
+          <div class="flex flex-col gap-4 pt-2">
+            <div class="flex flex-col gap-3 pb-4 border-b-2 border-[#fed7aa]">
               <div>
-                <h3 id="tituloCancionActiva" class="font-extrabold text-[#000000]" style="font-size: 48px; line-height: 1.2;"></h3>
-                <p id="autorCancionActiva" class="font-bold text-[#000000] mt-2" style="font-size: 34px;"></p>
+                <h3 id="tituloCancionActiva" class="font-extrabold text-[#000000]" style="font-size: clamp(24px, 5.8vw, 38px); line-height: 1.2;"></h3>
+                <p id="autorCancionActiva" class="font-bold text-[#000000] mt-1" style="font-size: clamp(16px, 3.8vw, 24px);"></p>
               </div>
-              <div class="flex flex-wrap items-center gap-4">
+              <div class="flex flex-wrap items-center gap-2.5">
                 <button type="button" id="btnCopiarLetra" class="btn-suave btn-cancionero cursor-pointer">
                   Copiar letra
                 </button>
@@ -485,26 +481,26 @@
               </div>
             </div>
 
-            <div id="cajaLecturaCancion" class="w-full rounded-2xl bg-[#fffbf5] border-3 border-[#fb923c] px-4 py-6 sm:px-6 max-h-[75vh] overflow-y-auto">
+            <div id="cajaLecturaCancion" class="w-full rounded-2xl bg-[#fffbf5] border-2 border-[#fb923c] px-4 py-5 sm:px-6 max-h-[70vh] overflow-y-auto">
               <pre id="letraCancionActiva" class="whitespace-pre-wrap font-sans text-[#000000] font-medium"></pre>
             </div>
 
-            <div class="flex flex-wrap items-center justify-between gap-3">
-              <span id="avisoCancion" class="font-extrabold text-[#000000] min-h-[38px]" style="font-size: 32px;"></span>
-              <span class="font-bold text-[#000000]" style="font-size: 32px;">Unión Boquense</span>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span id="avisoCancion" class="font-extrabold text-[#000000] min-h-[28px]" style="font-size: clamp(15px, 3.5vw, 22px);"></span>
+              <span class="font-bold text-[#000000]" style="font-size: clamp(15px, 3.5vw, 22px);">Unión Boquense</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="videos" class="seccion-destacada px-4">
-      <div class="max-w-6xl mx-auto flex flex-col gap-5">
-        <div class="flex flex-wrap items-center justify-between gap-4">
-          <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Videos</h2>
-          <div class="flex flex-wrap items-center gap-3">
+    <section id="videos" class="seccion-destacada px-3 sm:px-4">
+      <div class="max-w-6xl mx-auto flex flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 class="font-extrabold text-[#000000]" style="font-size: clamp(28px, 6.5vw, 46px); line-height: 1.15;">Videos</h2>
+          <div class="flex flex-wrap items-center gap-2.5">
             <a href="https://www.instagram.com/union_boquense/" target="_blank" rel="noopener noreferrer" data-sonido-btn class="btn-naranja">
-              <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
@@ -512,7 +508,7 @@
               <span>Instagram</span>
             </a>
             <a href="https://www.youtube.com/@UnionBoquense" target="_blank" rel="noopener noreferrer" data-sonido-btn class="btn-naranja">
-              <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polygon points="5 3 19 12 5 21 5 3"></polygon>
               </svg>
               <span>YouTube</span>
@@ -520,8 +516,8 @@
           </div>
         </div>
 
-        <div class="flex flex-col gap-6">
-          <article class="tarjeta-app overflow-hidden flex flex-col gap-4">
+        <div class="flex flex-col gap-5">
+          <article class="tarjeta-app overflow-hidden flex flex-col gap-3">
             <div class="aspect-video bg-black">
               <iframe
                 class="w-full h-full"
@@ -532,12 +528,12 @@
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="px-6 pb-6">
-              <h3 class="font-extrabold text-[#000000]" style="font-size: 46px; line-height: 1.2;">ARRIBA LOS CORAZONES</h3>
+            <div class="px-5 pb-5">
+              <h3 class="font-extrabold text-[#000000]" style="font-size: clamp(22px, 5.2vw, 34px); line-height: 1.2;">ARRIBA LOS CORAZONES</h3>
             </div>
           </article>
 
-          <article class="tarjeta-app overflow-hidden flex flex-col gap-4">
+          <article class="tarjeta-app overflow-hidden flex flex-col gap-3">
             <div class="aspect-video bg-black">
               <iframe
                 class="w-full h-full"
@@ -548,22 +544,22 @@
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="px-6 pb-6">
-              <h3 class="font-extrabold text-[#000000]" style="font-size: 46px; line-height: 1.2;">Unión Boquense y los Zacatrapas</h3>
+            <div class="px-5 pb-5">
+              <h3 class="font-extrabold text-[#000000]" style="font-size: clamp(22px, 5.2vw, 34px); line-height: 1.2;">Unión Boquense y los Zacatrapas</h3>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="sede" class="seccion-destacada px-4">
-      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
-        <div class="flex flex-wrap items-center justify-between gap-4">
+    <section id="sede" class="seccion-destacada px-3 sm:px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-5 sm:p-8 flex flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Sede</h2>
-            <span id="badgeSede" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 34px;">Leído ✓</span>
+            <h2 class="font-extrabold text-[#000000]" style="font-size: clamp(28px, 6.5vw, 46px); line-height: 1.15;">Sede</h2>
+            <span id="badgeSede" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 20px;">Leído ✓</span>
           </div>
-          <div class="flex flex-wrap items-center gap-3">
+          <div class="flex flex-wrap items-center gap-2.5">
             <button
               type="button"
               class="btn-naranja cursor-pointer"
@@ -579,7 +575,7 @@
               class="btn-suave cursor-pointer"
               aria-expanded="false"
             >
-              <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                 <circle cx="12" cy="10" r="3"></circle>
               </svg>
@@ -588,7 +584,7 @@
           </div>
         </div>
 
-        <div id="panelSede" data-leido-box class="hidden space-y-5">
+        <div id="panelSede" data-leido-box class="hidden space-y-4">
           <p>
             <strong>Centro Cultural El Puente / Sede:</strong> Av. Don Pedro de Mendoza 1540, La Boca, CABA.
           </p>
@@ -600,12 +596,12 @@
           </p>
         </div>
 
-        <div id="panelPlanoSede" class="hidden pt-4 border-t-3 border-[#fed7aa] space-y-5">
-          <p class="font-extrabold text-[#000000]" style="font-size: 34px;">
+        <div id="panelPlanoSede" class="hidden pt-4 border-t-2 border-[#fed7aa] space-y-4">
+          <p class="font-extrabold text-[#000000]" style="font-size: clamp(17px, 4vw, 24px);">
             Plano de ubicación — Av. Don Pedro de Mendoza 1540, La Boca
           </p>
-          <div class="rounded-3xl bg-[#fff7ed] border-3 border-[#7c2d12] p-5 overflow-x-auto">
-            <svg viewBox="0 0 800 440" class="w-full h-auto min-w-[320px]" role="img" aria-label="Plano de ubicación de Av. Don Pedro de Mendoza 1540 en La Boca">
+          <div class="rounded-3xl bg-[#fff7ed] border-2 border-[#7c2d12] p-4 overflow-x-auto">
+            <svg viewBox="0 0 800 440" class="w-full h-auto min-w-[300px]" role="img" aria-label="Plano de ubicación de Av. Don Pedro de Mendoza 1540 en La Boca">
               <rect x="0" y="0" width="800" height="440" fill="#fffbf5" />
               <rect x="0" y="340" width="800" height="100" fill="#bae6fd" />
               <text x="24" y="395" fill="#000000" font-size="28" font-weight="800">RIACHUELO (Sur)</text>
@@ -635,12 +631,12 @@
       </div>
     </section>
 
-    <section id="redes-contacto" class="seccion-destacada px-4">
-      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
-        <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Redes y Contacto</h2>
-        <div class="grid grid-cols-5 gap-1.5 sm:gap-2.5 w-full">
-          <a href="https://www.instagram.com/union_boquense/" target="_blank" rel="noopener noreferrer" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
-            <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <section id="redes-contacto" class="seccion-destacada px-3 sm:px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-5 sm:p-8 flex flex-col gap-4">
+        <h2 class="font-extrabold text-[#000000]" style="font-size: clamp(28px, 6.5vw, 46px); line-height: 1.15;">Redes y Contacto</h2>
+        <div class="grid grid-cols-5 gap-1 sm:gap-2.5 w-full">
+          <a href="https://www.instagram.com/union_boquense/" target="_blank" rel="noopener noreferrer" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-0.5 no-underline">
+            <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
               <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
               <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
@@ -648,30 +644,30 @@
             <span>Instagram</span>
           </a>
 
-          <a href="https://www.youtube.com/@UnionBoquense" target="_blank" rel="noopener noreferrer" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
-            <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <a href="https://www.youtube.com/@UnionBoquense" target="_blank" rel="noopener noreferrer" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-0.5 no-underline">
+            <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polygon points="5 3 19 12 5 21 5 3"></polygon>
             </svg>
             <span>YouTube</span>
           </a>
 
-          <a href="https://wa.me/5491176770561" target="_blank" rel="noopener noreferrer" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
-            <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <a href="https://wa.me/5491176770561" target="_blank" rel="noopener noreferrer" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-0.5 no-underline">
+            <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
             </svg>
             <span>Teléfono</span>
           </a>
 
-          <a href="mailto:unionboquense@gmail.com" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
-            <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <a href="mailto:unionboquense@gmail.com" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-0.5 no-underline">
+            <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2" y="4" width="20" height="16" rx="2"></rect>
               <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
             </svg>
             <span>Correo</span>
           </a>
 
-          <button type="button" id="btnIrPlanoRedes" class="boton-cinco-app flex flex-col items-center justify-center gap-1 cursor-pointer">
-            <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <button type="button" id="btnIrPlanoRedes" class="boton-cinco-app flex flex-col items-center justify-center gap-0.5 cursor-pointer">
+            <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
               <circle cx="12" cy="10" r="3"></circle>
             </svg>
@@ -681,9 +677,9 @@
       </div>
     </section>
 
-    <section id="unirse-consultas" class="seccion-destacada px-4">
-      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
-        <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Unirse / Consultas</h2>
+    <section id="unirse-consultas" class="seccion-destacada px-3 sm:px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-5 sm:p-8 flex flex-col gap-4">
+        <h2 class="font-extrabold text-[#000000]" style="font-size: clamp(28px, 6.5vw, 46px); line-height: 1.15;">Unirse / Consultas</h2>
         <p>
           ¿Querés cantar, tocar algún instrumento, sumar humor o hacer una consulta sobre los ensayos en La Boca? Abrí el formulario y dejá tus datos.
         </p>
@@ -697,24 +693,24 @@
   </main>
 
   <footer class="fixed bottom-0 left-0 right-0 z-40 barra-fija-inferior shadow-md">
-    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5 grid grid-cols-3 gap-2 sm:gap-3">
-      <a href="https://wa.me/5491176770561" target="_blank" rel="noopener noreferrer" data-sonido-btn class="btn-suave boton-inferior-medido flex-col gap-1" aria-label="Teléfono y WhatsApp">
-        <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <div class="max-w-6xl mx-auto px-2.5 sm:px-5 py-2 grid grid-cols-3 gap-1.5 sm:gap-3">
+      <a href="https://wa.me/5491176770561" target="_blank" rel="noopener noreferrer" data-sonido-btn class="btn-suave boton-inferior-medido flex-col gap-0.5" aria-label="Teléfono y WhatsApp">
+        <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
         </svg>
         <span>Teléfono</span>
       </a>
 
-      <a href="mailto:unionboquense@gmail.com" data-sonido-btn class="btn-suave boton-inferior-medido flex-col gap-1" aria-label="Correo electrónico">
-        <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <a href="mailto:unionboquense@gmail.com" data-sonido-btn class="btn-suave boton-inferior-medido flex-col gap-0.5" aria-label="Correo electrónico">
+        <svg class="w-5 h-5 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <rect x="2" y="4" width="20" height="16" rx="2"></rect>
           <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
         </svg>
         <span>Correo</span>
       </a>
 
-      <button type="button" id="btnAbrirModalFijoInferior" class="btn-naranja boton-inferior-medido flex-col gap-1 cursor-pointer">
-        <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <button type="button" id="btnAbrirModalFijoInferior" class="btn-naranja boton-inferior-medido flex-col gap-0.5 cursor-pointer">
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
           <circle cx="8.5" cy="7" r="4"></circle>
           <line x1="20" y1="8" x2="20" y2="14"></line>
@@ -726,37 +722,37 @@
   </footer>
 
   <div id="modalReserva" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/55 p-3 sm:p-5 overflow-y-auto">
-    <div class="tarjeta-app caja-modal-medida max-w-4xl w-full p-6 sm:p-8 shadow-xl relative my-auto">
-      <button type="button" id="btnCerrarModal" class="absolute top-3 right-4 text-[#000000] font-extrabold leading-none cursor-pointer px-2 py-1" style="font-size: 46px;" aria-label="Cerrar">
+    <div class="tarjeta-app caja-modal-medida max-w-4xl w-full p-5 sm:p-8 shadow-xl relative my-auto">
+      <button type="button" id="btnCerrarModal" class="absolute top-2 right-3 text-[#000000] font-extrabold leading-none cursor-pointer px-2 py-1" style="font-size: 36px;" aria-label="Cerrar">
         &times;
       </button>
       <p class="subtitulo-modal font-extrabold uppercase tracking-wider mb-1">Unión Boquense • La Boca</p>
-      <h3 class="font-extrabold mb-5">Unirse / Consultas</h3>
+      <h3 class="font-extrabold mb-4">Unirse / Consultas</h3>
       <form id="formReserva" class="space-y-4">
         <div>
-          <label class="block font-extrabold mb-1.5" for="campoNombre">Nombre y apellido</label>
+          <label class="block font-extrabold mb-1" for="campoNombre">Nombre y apellido</label>
           <input type="text" id="campoNombre" name="nombre" required class="w-full bg-white border-[#7c2d12] focus:outline-none focus:border-[#ea580c]" />
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label class="block font-extrabold mb-1.5" for="campoTelefono">Teléfono / WhatsApp</label>
+            <label class="block font-extrabold mb-1" for="campoTelefono">Teléfono / WhatsApp</label>
             <input type="tel" id="campoTelefono" name="telefono" required class="w-full bg-white border-[#7c2d12] focus:outline-none focus:border-[#ea580c]" />
           </div>
           <div>
-            <label class="block font-extrabold mb-1.5" for="campoBarrio">Barrio</label>
+            <label class="block font-extrabold mb-1" for="campoBarrio">Barrio</label>
             <input type="text" id="campoBarrio" name="barrio" placeholder="Ej. La Boca" class="w-full bg-white border-[#7c2d12] focus:outline-none focus:border-[#ea580c]" />
           </div>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label class="block font-extrabold mb-1.5" for="campoMayorMenor">Mayor o menor de edad</label>
+            <label class="block font-extrabold mb-1" for="campoMayorMenor">Mayor o menor de edad</label>
             <select id="campoMayorMenor" name="mayorOMenor" class="w-full border-[#7c2d12] bg-white focus:outline-none focus:border-[#ea580c]">
               <option value="Mayor de edad">Mayor de edad</option>
               <option value="Menor de edad">Menor de edad</option>
             </select>
           </div>
           <div>
-            <label class="block font-extrabold mb-1.5" for="campoParticipacion">Participación / Tipo</label>
+            <label class="block font-extrabold mb-1" for="campoParticipacion">Participación / Tipo</label>
             <select id="campoParticipacion" name="participacion" class="w-full border-[#7c2d12] bg-white focus:outline-none focus:border-[#ea580c]">
               <option value="Unirme - Coro y canto">Unirme - Coro y canto</option>
               <option value="Unirme - Instrumentos / Ritmo">Unirme - Instrumentos / Ritmo</option>
@@ -766,10 +762,10 @@
           </div>
         </div>
         <div>
-          <label class="block font-extrabold mb-1.5" for="campoMensaje">Consulta o comentario (opcional)</label>
+          <label class="block font-extrabold mb-1" for="campoMensaje">Consulta o comentario (opcional)</label>
           <textarea id="campoMensaje" name="mensaje" rows="3" class="w-full bg-white border-[#7c2d12] focus:outline-none focus:border-[#ea580c]"></textarea>
         </div>
-        <div id="estadoEnvio" class="font-extrabold min-h-[38px]"></div>
+        <div id="estadoEnvio" class="font-extrabold min-h-[28px]"></div>
         <div class="flex flex-wrap items-center justify-end gap-3 pt-2">
           <button type="button" id="btnCancelarModal" class="btn-suave cursor-pointer">
             Cancelar
@@ -783,8 +779,6 @@
   </div>
 
   <script>
-    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxZysoaUvM3hZcIbogZnIt9ccs3E0VmuiLP-poa_aHoE6dQzFggBbXxTqgimCVkRDQf/exec";
-
     let sonidoActivo = true;
     let audioCtx = null;
 
@@ -946,16 +940,16 @@
       if (modoEnsayoActivo) {
         if (listaTemas) listaTemas.classList.add("hidden");
         if (cajaLectura) {
-          cajaLectura.classList.remove("max-h-[75vh]");
-          cajaLectura.classList.add("min-h-[75vh]");
+          cajaLectura.classList.remove("max-h-[70vh]");
+          cajaLectura.classList.add("min-h-[70vh]");
         }
         this.classList.add("pulsado-activo");
         this.textContent = "Mostrar lista de temas";
       } else {
         if (listaTemas) listaTemas.classList.remove("hidden");
         if (cajaLectura) {
-          cajaLectura.classList.remove("min-h-[75vh]");
-          cajaLectura.classList.add("max-h-[75vh]");
+          cajaLectura.classList.remove("min-h-[70vh]");
+          cajaLectura.classList.add("max-h-[70vh]");
         }
         this.classList.remove("pulsado-activo");
         this.textContent = "Ampliar lector ensayo";
@@ -1140,7 +1134,7 @@ LARARARA LARALARAR LARALARA`
 La agrupación llega otra vez hasta aquí
 Para brindar un abrazo una canción
 Y al entonar lo hacemos con emoción
-Le traemos la alegría que XXXX nos lego
+Le traemos la alegría que el barrio nos legó
 porque en La Boca 
 La gente ama y desparrama su algarabía
 Vamos muchachos cantemos todos y demostremos nuestra alegría
@@ -1517,6 +1511,28 @@ Apaga luz, Mariluz...`
     let cancionActivaId = CANCIONERO[0].id;
     let filtroTexto = "";
 
+    function aplicarEscudo() {
+      const imgs = document.querySelectorAll("img.escudo-union");
+      if (window.google && google.script && google.script.run) {
+        google.script.run
+          .withSuccessHandler(function(dataUrl) {
+            if (dataUrl) {
+              imgs.forEach(function(img) { img.src = dataUrl; });
+            }
+          })
+          .withFailureHandler(function(err) {
+            console.error("Error al cargar escudo desde Apps Script:", err);
+          })
+          .obtenerUrlEscudo();
+      } else {
+        imgs.forEach(function(img) {
+          if (!img.getAttribute("src")) {
+            img.src = "./icon-512.png";
+          }
+        });
+      }
+    }
+
     function obtenerCancionesFiltradas() {
       const q = filtroTexto.trim().toLowerCase();
       if (!q) return CANCIONERO;
@@ -1550,13 +1566,13 @@ Apaga luz, Mariluz...`
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className =
-          "w-full text-left px-5 py-4 rounded-2xl border-3 transition cursor-pointer flex items-center justify-between gap-4 " +
+          "w-full text-left px-4 py-3 rounded-2xl border-2 transition cursor-pointer flex items-center justify-between gap-3 " +
           (activa
             ? "bg-[#ea580c] text-white border-[#7c2d12] font-extrabold"
             : "bg-white hover:bg-[#ffedd5] text-[#000000] border-[#fed7aa] font-bold");
         btn.innerHTML =
-          '<span class="truncate ' + (activa ? "text-white" : "text-[#000000]") + '" style="font-size: 38px; line-height: 1.25;">' + (idx + 1) + ". " + cancion.titulo + "</span>" +
-          '<span class="font-extrabold shrink-0 ' + (activa ? "text-white" : "text-[#000000]") + '" style="font-size: 26px;">VER</span>';
+          '<span class="truncate ' + (activa ? "text-white" : "text-[#000000]") + '" style="font-size: clamp(17px, 4.1vw, 26px); line-height: 1.25;">' + (idx + 1) + ". " + cancion.titulo + "</span>" +
+          '<span class="font-extrabold shrink-0 ' + (activa ? "text-white" : "text-[#000000]") + '" style="font-size: clamp(13px, 3vw, 18px);">VER</span>';
         btn.addEventListener("click", function(ev) {
           ev.stopPropagation();
           cancionActivaId = cancion.id;
@@ -1805,14 +1821,14 @@ Apaga luz, Mariluz...`
       };
 
       if (!payload.nombre && !payload.telefono) {
-        estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+        estado.className = "font-extrabold text-[#000000] min-h-[28px]";
         estado.textContent = "Completá tu nombre y teléfono/WhatsApp.";
         return;
       }
 
       btnEnviar.disabled = true;
       btnEnviar.textContent = "Enviando...";
-      estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+      estado.className = "font-extrabold text-[#000000] min-h-[28px]";
       estado.textContent = "Registrando envío...";
 
       if (window.google && google.script && google.script.run) {
@@ -1822,71 +1838,36 @@ Apaga luz, Mariluz...`
             btnEnviar.textContent = "Enviar";
             if (res && res.ok) {
               if (res.correoEnviado) {
-                estado.className = "font-extrabold text-[#15803d] min-h-[38px]";
-                estado.textContent = "¡Listo! Felicidades... Quedó registrado y se lo vamos a enviar con una paloma a Unión Boquense ";
+                estado.className = "font-extrabold text-[#15803d] min-h-[28px]";
+                estado.textContent = "¡Listo! Felicidades... Quedó registrado y se lo vamos a enviar con una paloma a Unión Boquense";
                 sonarBoton([523.25, 659.25, 783.99]);
               } else {
-                estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+                estado.className = "font-extrabold text-[#000000] min-h-[28px]";
                 estado.textContent = "Se guardó en la planilla, pero no se pudo enviar el correo" + (res.errorCorreo ? ": " + res.errorCorreo : ".");
               }
               document.getElementById("formReserva").reset();
             } else {
-              estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+              estado.className = "font-extrabold text-[#000000] min-h-[28px]";
               estado.textContent = (res && res.error) || "No se pudo guardar el envío.";
             }
           })
           .withFailureHandler(function(err) {
             btnEnviar.disabled = false;
             btnEnviar.textContent = "Enviar";
-            estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+            estado.className = "font-extrabold text-[#000000] min-h-[28px]";
             estado.textContent = "Error al enviar: " + (err && err.message ? err.message : err);
           })
           .guardarReserva(payload);
-      } else if (APPS_SCRIPT_URL) {
-        const cuerpo = new URLSearchParams(payload);
-        fetch(APPS_SCRIPT_URL, {
-          method: "POST",
-          body: cuerpo
-        })
-          .then(function(resp) { return resp.text(); })
-          .then(function(txt) {
-            let res = null;
-            try { res = JSON.parse(txt); } catch (e) { res = { ok: true, correoEnviado: true }; }
-            btnEnviar.disabled = false;
-            btnEnviar.textContent = "Enviar";
-            if (res && res.ok !== false) {
-              estado.className = "font-extrabold text-[#15803d] min-h-[38px]";
-              estado.textContent = "¡Listo! Felicidades... Quedó registrado y se lo vamos a enviar con una paloma a Unión Boquense ";
-              sonarBoton([523.25, 659.25, 783.99]);
-              document.getElementById("formReserva").reset();
-            } else {
-              estado.className = "font-extrabold text-[#000000] min-h-[38px]";
-              estado.textContent = (res && res.error) || "No se pudo guardar el envío.";
-            }
-          })
-          .catch(function(err) {
-            btnEnviar.disabled = false;
-            btnEnviar.textContent = "Enviar";
-            estado.className = "font-extrabold text-[#000000] min-h-[38px]";
-            estado.textContent = "Error al enviar: " + (err && err.message ? err.message : err);
-          });
       } else {
         btnEnviar.disabled = false;
         btnEnviar.textContent = "Enviar";
-        estado.className = "font-extrabold text-[#000000] min-h-[38px]";
-        estado.textContent = "Formulario listo (sin URL configurada).";
+        estado.className = "font-extrabold text-[#000000] min-h-[28px]";
+        estado.textContent = "Formulario listo (vista previa local sin Apps Script).";
       }
     });
 
-    if ("serviceWorker" in navigator) {
-      window.addEventListener("load", function() {
-        navigator.serviceWorker.register("./service-worker.js").catch(function(err) {
-          console.error("Error al registrar Service Worker:", err);
-        });
-      });
-    }
-
     renderCancionero();
+    aplicarEscudo();
   </script>
 </body>
 </html>
