@@ -1,0 +1,1892 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unión Boquense | Agrupación Humorística Coral y Musical</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#ea580c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Unión Boquense">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #fffbf5 !important;
+      color: #000000 !important;
+      font-size: 46px !important;
+      line-height: 1.45 !important;
+      overflow-x: hidden;
+      padding-bottom: 165px;
+    }
+    p, li, pre, input, select, textarea, label {
+      font-size: 46px !important;
+      line-height: 1.45 !important;
+      color: #000000 !important;
+    }
+    .barra-fija-superior {
+      background-color: #fff7ed !important;
+      color: #000000 !important;
+      border-bottom: 3px solid #7c2d12 !important;
+    }
+    .barra-fija-inferior {
+      background-color: #ffffff !important;
+      color: #000000 !important;
+      border-top: 3px solid #7c2d12 !important;
+    }
+    .portada-app {
+      background: linear-gradient(180deg, #ffedd5 0%, #fff7ed 65%, #fffbf5 100%) !important;
+      border-bottom: 3px solid #fdba74 !important;
+    }
+    .tarjeta-app {
+      background-color: #ffffff !important;
+      color: #000000 !important;
+      border: 3px solid #fb923c !important;
+      border-radius: 24px !important;
+    }
+    .boton-cinco-app {
+      background-color: #ffffff !important;
+      color: #000000 !important;
+      border: 3px solid #ea580c !important;
+      border-radius: 18px !important;
+      min-height: 86px !important;
+      min-width: 0 !important;
+      padding: 10px 10px !important;
+      font-size: 23px !important;
+      font-weight: 800 !important;
+      line-height: 1.15 !important;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .boton-cinco-app:hover {
+      background-color: #ffedd5 !important;
+      border-color: #7c2d12 !important;
+      transform: translateY(-1px);
+    }
+    .boton-inferior-medido {
+      min-height: 102px !important;
+      min-width: 0 !important;
+      padding: 12px 10px !important;
+      font-size: 24px !important;
+      font-weight: 800 !important;
+      line-height: 1.15 !important;
+      border-radius: 18px !important;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .btn-naranja {
+      background-color: #ea580c !important;
+      color: #ffffff !important;
+      border: 3px solid #7c2d12 !important;
+      border-radius: 18px !important;
+      min-height: 76px !important;
+      min-width: 0 !important;
+      padding: 12px 20px !important;
+      font-size: 26px !important;
+      font-weight: 800 !important;
+      line-height: 1.2 !important;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+    .btn-naranja:hover {
+      background-color: #c2410c !important;
+      color: #ffffff !important;
+    }
+    .btn-suave {
+      background-color: #ffedd5 !important;
+      color: #000000 !important;
+      border: 3px solid #9a3412 !important;
+      border-radius: 18px !important;
+      min-height: 72px !important;
+      min-width: 0 !important;
+      padding: 10px 16px !important;
+      font-size: 24px !important;
+      font-weight: 800 !important;
+      line-height: 1.2 !important;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+    .btn-suave:hover {
+      background-color: #fed7aa !important;
+      color: #000000 !important;
+    }
+    .btn-cancionero {
+      min-height: 90px !important;
+      padding: 16px 26px !important;
+      font-size: 32px !important;
+      border-radius: 22px !important;
+    }
+    .pulsado-activo {
+      background-color: #15803d !important;
+      color: #ffffff !important;
+      border-color: #14532d !important;
+    }
+    .texto-leido {
+      background-color: #f0fdf4 !important;
+      border: 3px solid #22c55e !important;
+      border-radius: 22px !important;
+      padding: 22px !important;
+    }
+    .escudo-app-grande {
+      width: 210px;
+      height: 210px;
+      border-radius: 9999px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #ffffff;
+      border: 4px solid #9a3412;
+      box-shadow: 0 8px 20px rgba(124, 45, 18, 0.14);
+    }
+    .escudo-app-grande img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .escudo-app-chico {
+      width: 64px;
+      height: 64px;
+      border-radius: 9999px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #ffffff;
+      border: 3px solid #9a3412;
+    }
+    .escudo-app-chico img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .seccion-destacada {
+      scroll-margin-top: 265px;
+    }
+    #letraCancionActiva {
+      font-size: 46px !important;
+      line-height: 1.5 !important;
+      width: 100%;
+      max-width: none !important;
+      color: #000000 !important;
+    }
+    #letraCancionActiva.letra-cancion-grande {
+      font-size: 68px !important;
+      line-height: 1.48 !important;
+    }
+    #modalReserva .caja-modal-medida,
+    #modalReserva .caja-modal-medida p,
+    #modalReserva .caja-modal-medida h3,
+    #modalReserva .caja-modal-medida label,
+    #modalReserva .caja-modal-medida input,
+    #modalReserva .caja-modal-medida select,
+    #modalReserva .caja-modal-medida textarea {
+      font-size: 30px !important;
+      line-height: 1.38 !important;
+      color: #000000 !important;
+    }
+    #modalReserva .caja-modal-medida h3 {
+      font-size: 42px !important;
+      line-height: 1.2 !important;
+    }
+    #modalReserva .caja-modal-medida .subtitulo-modal {
+      font-size: 24px !important;
+      line-height: 1.25 !important;
+    }
+    #modalReserva .caja-modal-medida input,
+    #modalReserva .caja-modal-medida select,
+    #modalReserva .caja-modal-medida textarea {
+      min-height: 68px !important;
+      padding: 14px 16px !important;
+      border-width: 3px !important;
+      border-radius: 16px !important;
+    }
+    #modalReserva .caja-modal-medida .btn-naranja,
+    #modalReserva .caja-modal-medida .btn-suave {
+      min-height: 68px !important;
+      padding: 14px 24px !important;
+      font-size: 28px !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#fffbf5] text-[#000000]">
+  <header class="fixed top-0 left-0 right-0 z-40 barra-fija-superior shadow-sm">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5 flex flex-col gap-2">
+      <div class="flex items-center justify-between gap-2">
+        <a href="#" data-sonido-btn class="flex items-center gap-2.5 min-w-0 text-[#000000] no-underline">
+          <span class="escudo-app-chico shrink-0">
+            <img class="escudo-union" src="./icon-192.png" alt="Logo Unión Boquense" />
+          </span>
+          <span class="font-extrabold text-[#000000] truncate" style="font-size: 34px; line-height: 1.15;">
+            Unión Boquense
+          </span>
+        </a>
+        <button
+          type="button"
+          id="btnToggleSonido"
+          class="btn-suave shrink-0 cursor-pointer"
+          aria-pressed="true"
+        >
+          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <span>Sonido: ON</span>
+        </button>
+      </div>
+
+      <nav aria-label="Accesos principales" class="grid grid-cols-5 gap-1.5 sm:gap-2.5 w-full">
+        <a href="#cancionero" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
+          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+          <span>Cancionero</span>
+        </a>
+
+        <a href="#videos" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
+          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+          <span>Videos</span>
+        </a>
+
+        <a href="#sede" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
+          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Sede</span>
+        </a>
+
+        <a href="#origenes" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
+          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span>Orígenes</span>
+        </a>
+
+        <button type="button" id="btnAbrirModalSuperior" class="boton-cinco-app flex flex-col items-center justify-center gap-1 cursor-pointer">
+          <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="8.5" cy="7" r="4"></circle>
+            <line x1="20" y1="8" x2="20" y2="14"></line>
+            <line x1="23" y1="11" x2="17" y2="11"></line>
+          </svg>
+          <span>Unirse</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="h-[250px]"></div>
+
+  <section class="portada-app py-7 px-4">
+    <div class="max-w-5xl mx-auto flex flex-col items-center text-center gap-3">
+      <div class="escudo-app-grande">
+        <img class="escudo-union" src="./icon-512.png" alt="Logo Unión Boquense" />
+      </div>
+      <h1 class="font-extrabold tracking-tight text-[#000000]" style="font-size: 64px; line-height: 1.1;">
+        UNIÓN BOQUENSE
+      </h1>
+      <p class="font-bold text-[#000000]" style="font-size: 36px; line-height: 1.3;">
+        AGRUPACIÓN HUMORÍSTICA CORAL Y MUSICAL
+      </p>
+    </div>
+  </section>
+
+  <main class="space-y-6 py-4">
+    <section id="raices" class="seccion-destacada px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Raíces</h2>
+            <span id="badgeRaices" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 34px;">Leído ✓</span>
+          </div>
+          <button
+            type="button"
+            class="btn-naranja cursor-pointer"
+            data-toggle-panel="panelRaices"
+            data-estado-badge="badgeRaices"
+            aria-expanded="false"
+          >
+            Expandir texto
+          </button>
+        </div>
+        <div id="panelRaices" data-leido-box class="hidden space-y-5">
+          <p>
+            Unión Boquense cuida y transmite la memoria viva del barrio de La Boca a través de las canciones que quedaron en la voz de los vecinos, en cuadernos, en grabaciones antiguas y en el afecto de cada generación.
+          </p>
+          <p>
+            La tradición no se guarda como pieza de museo: se canta, se comparte en ronda y se vuelve a encender para que quienes nunca la escucharon la conozcan y quienes la vivieron revivan un recuerdo entrañable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="origenes" class="seccion-destacada px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Orígenes</h2>
+            <span id="badgeOrigenes" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 34px;">Leído ✓</span>
+          </div>
+          <button
+            type="button"
+            class="btn-naranja cursor-pointer"
+            data-toggle-panel="panelOrigenes"
+            data-estado-badge="badgeOrigenes"
+            aria-expanded="false"
+          >
+            Expandir texto
+          </button>
+        </div>
+        <div id="panelOrigenes" data-leido-box class="hidden space-y-5">
+          <p>
+            <strong>Unión Boquense:</strong> Agrupación humorística, coral y musical nacida en la década de los 80 y vuelta a encender con fuerza en 2018 para recuperar el patrimonio musical de La Boca, con presentaciones en corsos, encuentros barriales y ciclos culturales como la Noche de los Museos en La Boca.
+          </p>
+          <p>
+            <strong>El barrio de La Boca y el carnaval porteño:</strong> Marcado por el Riachuelo, el puerto, los conventillos, las casas de chapa y zinc, las veredas compartidas y la llegada de familias inmigrantes —en especial italianas— La Boca fue uno de los corazones del carnaval tradicional porteño desde fines del siglo XIX y durante la primera mitad del siglo XX, con corsos callejeros multitudinarios y comparsas que reunían a decenas y hasta cientos de vecinos.
+          </p>
+          <p>
+            <strong>Agrupaciones humorísticas, corales y musicales:</strong> A diferencia de otras formaciones centradas solo en el desfile o la percusión, estas agrupaciones combinan canto coral a varias voces, arreglos musicales, vestuario o caracterización festiva y cuadros de humor, sátira y picardía criolla-italiana. En la memoria boquense y porteña figuran expresiones históricas y agrupaciones de este linaje como Los Linyeras, Los Nenes de Suárez y Caboto, Que Risata y las comparsas y reuniones que reunían a viejas formaciones del barrio.
+          </p>
+          <p>
+            <strong>Repertorio y legado musical:</strong> El cancionero dialoga con el himno de La Boca, las canciones de ronda y piezas emblemáticas como <em>Arriba los corazones</em> (de Alfredo y Domingo Sotto, del disco <em>Este es mi barrio, la República de La Boca</em>, 1999, con dirección musical de Vicente Castronovo, voces de Norberto y Eduardo Baschiera, grabación en Estudio FA el 24/10/2020 y partitura para bandoneón conservada por Pedro Susino).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="compas" class="seccion-destacada px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Compás</h2>
+            <span id="badgeCompas" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 34px;">Leído ✓</span>
+          </div>
+          <button
+            type="button"
+            class="btn-naranja cursor-pointer"
+            data-toggle-panel="panelCompas"
+            data-estado-badge="badgeCompas"
+            aria-expanded="false"
+          >
+            Expandir texto
+          </button>
+        </div>
+        <div id="panelCompas" data-leido-box class="hidden space-y-5">
+          <p>
+            En el sonido característico se destacaban <strong>bandoneones y acordeones</strong> en la percusión, acompañados de <strong>tilines, zambombas y martillos</strong>. La zambomba —tambor de fricción de raíz afro-atlántica arraigado en fiestas populares hispanas y traído y recreado con el bagaje festivo e inmigrante— junto con los martillos y los tilines formaron parte de la percusión callejera y festiva que los inmigrantes y vecinos hicieron propia en corsos y celebraciones del barrio.
+          </p>
+          <p>
+            Hoy <strong>Unión Boquense</strong> es la última agrupación que entre sus músicos mantiene el <strong>bandoneón</strong> e incorporó el <strong>piano</strong> en su orquesta, sosteniendo además el ritmo <strong>1, 2, 123</strong> característico de los italianos que, cuando cantaban en reuniones, acompañaban con ese compás golpeando las mesas y las sillas después de las comidas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="picardia" class="seccion-destacada px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Picardía</h2>
+            <span id="badgePicardia" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 34px;">Leído ✓</span>
+          </div>
+          <button
+            type="button"
+            class="btn-naranja cursor-pointer"
+            data-toggle-panel="panelPicardia"
+            data-estado-badge="badgePicardia"
+            aria-expanded="false"
+          >
+            Expandir texto
+          </button>
+        </div>
+        <div id="panelPicardia" data-leido-box class="hidden space-y-5">
+          <p>
+            Coplas, parodias y cuadros humorísticos de barrio que retratan con chispa la vida cotidiana, los precios, los amores, los corsos y las costumbres compartidas en La Boca.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cancionero" class="seccion-destacada px-4">
+      <div id="tarjetaCancionero" class="max-w-6xl mx-auto tarjeta-app overflow-hidden">
+        <div class="portada-app px-6 py-7 flex flex-col gap-5">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="font-extrabold uppercase tracking-wider text-[#000000]" style="font-size: 32px;">
+                20 Canciones
+              </span>
+              <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">
+                Cancionero
+              </h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-4">
+              <button type="button" id="btnTamanoLetra" class="btn-suave btn-cancionero cursor-pointer">
+                Letra grande
+              </button>
+              <button type="button" id="btnModoEnsayo" class="btn-naranja btn-cancionero cursor-pointer">
+                Ampliar lector ensayo
+              </button>
+            </div>
+          </div>
+
+          <input
+            type="search"
+            id="buscarCancion"
+            placeholder="Buscar canción..."
+            class="w-full rounded-2xl bg-white text-[#000000] placeholder-stone-600 border-3 border-[#7c2d12] px-5 py-4 font-semibold focus:outline-none focus:border-[#ea580c]"
+          />
+        </div>
+
+        <div class="flex flex-col gap-6 p-6 sm:p-8">
+          <div id="bloqueListaTemas" class="rounded-2xl bg-[#fff7ed] border-3 border-[#fed7aa] p-5 flex flex-col gap-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <span class="font-extrabold uppercase tracking-wider text-[#000000]" style="font-size: 40px;">Temas</span>
+              <span id="contadorCanciones" class="font-extrabold px-4 py-1.5 rounded-2xl bg-[#fed7aa] text-[#000000] border-3 border-[#ea580c]" style="font-size: 30px;"></span>
+            </div>
+            <div id="listaCanciones" class="flex flex-col gap-3 max-h-[420px] overflow-y-auto pr-1"></div>
+          </div>
+
+          <div class="flex flex-col gap-5 pt-2">
+            <div class="flex flex-col gap-4 pb-5 border-b-3 border-[#fed7aa]">
+              <div>
+                <h3 id="tituloCancionActiva" class="font-extrabold text-[#000000]" style="font-size: 48px; line-height: 1.2;"></h3>
+                <p id="autorCancionActiva" class="font-bold text-[#000000] mt-2" style="font-size: 34px;"></p>
+              </div>
+              <div class="flex flex-wrap items-center gap-4">
+                <button type="button" id="btnCopiarLetra" class="btn-suave btn-cancionero cursor-pointer">
+                  Copiar letra
+                </button>
+                <button type="button" id="btnDescargarLetra" class="btn-suave btn-cancionero cursor-pointer">
+                  Descargar PDF
+                </button>
+              </div>
+            </div>
+
+            <div id="cajaLecturaCancion" class="w-full rounded-2xl bg-[#fffbf5] border-3 border-[#fb923c] px-4 py-6 sm:px-6 max-h-[75vh] overflow-y-auto">
+              <pre id="letraCancionActiva" class="whitespace-pre-wrap font-sans text-[#000000] font-medium"></pre>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <span id="avisoCancion" class="font-extrabold text-[#000000] min-h-[38px]" style="font-size: 32px;"></span>
+              <span class="font-bold text-[#000000]" style="font-size: 32px;">Unión Boquense</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos" class="seccion-destacada px-4">
+      <div class="max-w-6xl mx-auto flex flex-col gap-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Videos</h2>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="https://www.instagram.com/union_boquense/" target="_blank" rel="noopener noreferrer" data-sonido-btn class="btn-naranja">
+              <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://www.youtube.com/@UnionBoquense" target="_blank" rel="noopener noreferrer" data-sonido-btn class="btn-naranja">
+              <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              <span>YouTube</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6">
+          <article class="tarjeta-app overflow-hidden flex flex-col gap-4">
+            <div class="aspect-video bg-black">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/ho9VlXqDR6c"
+                title="ARRIBA LOS CORAZONES - Unión Boquense"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="px-6 pb-6">
+              <h3 class="font-extrabold text-[#000000]" style="font-size: 46px; line-height: 1.2;">ARRIBA LOS CORAZONES</h3>
+            </div>
+          </article>
+
+          <article class="tarjeta-app overflow-hidden flex flex-col gap-4">
+            <div class="aspect-video bg-black">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/2h0swFQ1Rtg"
+                title="Unión Boquense y los Zacatrapas"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="px-6 pb-6">
+              <h3 class="font-extrabold text-[#000000]" style="font-size: 46px; line-height: 1.2;">Unión Boquense y los Zacatrapas</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sede" class="seccion-destacada px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Sede</h2>
+            <span id="badgeSede" class="inline-block mt-1 font-extrabold text-[#000000] hidden" style="font-size: 34px;">Leído ✓</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              class="btn-naranja cursor-pointer"
+              data-toggle-panel="panelSede"
+              data-estado-badge="badgeSede"
+              aria-expanded="false"
+            >
+              Expandir texto
+            </button>
+            <button
+              type="button"
+              id="btnTogglePlano"
+              class="btn-suave cursor-pointer"
+              aria-expanded="false"
+            >
+              <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Plano</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="panelSede" data-leido-box class="hidden space-y-5">
+          <p>
+            <strong>Centro Cultural El Puente / Sede:</strong> Av. Don Pedro de Mendoza 1540, La Boca, CABA.
+          </p>
+          <p>
+            <strong>Ensayos:</strong> Todos los miércoles y viernes de 19:00 a 21:00, en diciembre y enero no se afloja ni un segundo: ensayos sin interrupciones para llegar bien aceitados, con la garganta lista y el ritmo a punto para romperla en los carnavales de febrero.
+          </p>
+          <p>
+            Compartimos el espacio con <strong>Los Pibes de Don Bosco</strong> y trabajamos en conjunto con actividades. Infaltable el festejo del cumpleaños de La Boca el 23 de agosto. Además de hacer música y compartir el repertorio, celebramos la amistad compartiendo algo rico.
+          </p>
+        </div>
+
+        <div id="panelPlanoSede" class="hidden pt-4 border-t-3 border-[#fed7aa] space-y-5">
+          <p class="font-extrabold text-[#000000]" style="font-size: 34px;">
+            Plano de ubicación — Av. Don Pedro de Mendoza 1540, La Boca
+          </p>
+          <div class="rounded-3xl bg-[#fff7ed] border-3 border-[#7c2d12] p-5 overflow-x-auto">
+            <svg viewBox="0 0 800 440" class="w-full h-auto min-w-[320px]" role="img" aria-label="Plano de ubicación de Av. Don Pedro de Mendoza 1540 en La Boca">
+              <rect x="0" y="0" width="800" height="440" fill="#fffbf5" />
+              <rect x="0" y="340" width="800" height="100" fill="#bae6fd" />
+              <text x="24" y="395" fill="#000000" font-size="28" font-weight="800">RIACHUELO (Sur)</text>
+              <line x1="60" y1="260" x2="740" y2="260" stroke="#7c2d12" stroke-width="14" />
+              <text x="110" y="242" fill="#000000" font-size="24" font-weight="800">Av. Don Pedro de Mendoza</text>
+              <line x1="220" y1="60" x2="220" y2="335" stroke="#fb923c" stroke-width="8" />
+              <text x="150" y="120" fill="#000000" font-size="22" font-weight="700">Alte. Brown</text>
+              <line x1="560" y1="60" x2="560" y2="335" stroke="#fb923c" stroke-width="8" />
+              <text x="575" y="160" fill="#000000" font-size="22" font-weight="700">Necochea</text>
+              <circle cx="400" cy="260" r="22" fill="#ea580c" stroke="#000000" stroke-width="5" />
+              <rect x="210" y="165" width="380" height="58" rx="16" fill="#ffedd5" stroke="#7c2d12" stroke-width="4" />
+              <text x="230" y="202" fill="#000000" font-size="24" font-weight="800">Puente / Mendoza 1540</text>
+            </svg>
+          </div>
+          <div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Av.+Don+Pedro+de+Mendoza+1540,+La+Boca,+Buenos+Aires"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-sonido-btn
+              class="btn-naranja"
+            >
+              Abrir en Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="redes-contacto" class="seccion-destacada px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
+        <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Redes y Contacto</h2>
+        <div class="grid grid-cols-5 gap-1.5 sm:gap-2.5 w-full">
+          <a href="https://www.instagram.com/union_boquense/" target="_blank" rel="noopener noreferrer" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
+            <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>Instagram</span>
+          </a>
+
+          <a href="https://www.youtube.com/@UnionBoquense" target="_blank" rel="noopener noreferrer" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
+            <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+            <span>YouTube</span>
+          </a>
+
+          <a href="https://wa.me/5491176770561" target="_blank" rel="noopener noreferrer" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
+            <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>Teléfono</span>
+          </a>
+
+          <a href="mailto:unionboquense@gmail.com" data-sonido-btn class="boton-cinco-app flex flex-col items-center justify-center gap-1 no-underline">
+            <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>Correo</span>
+          </a>
+
+          <button type="button" id="btnIrPlanoRedes" class="boton-cinco-app flex flex-col items-center justify-center gap-1 cursor-pointer">
+            <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Plano</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="unirse-consultas" class="seccion-destacada px-4">
+      <div class="max-w-6xl mx-auto tarjeta-app p-6 sm:p-8 flex flex-col gap-5">
+        <h2 class="font-extrabold text-[#000000]" style="font-size: 56px; line-height: 1.15;">Unirse / Consultas</h2>
+        <p>
+          ¿Querés cantar, tocar algún instrumento, sumar humor o hacer una consulta sobre los ensayos en La Boca? Abrí el formulario y dejá tus datos.
+        </p>
+        <div>
+          <button type="button" id="btnAbrirModalSeccion" class="btn-naranja cursor-pointer">
+            Unirse / Consultar
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fixed bottom-0 left-0 right-0 z-40 barra-fija-inferior shadow-md">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5 grid grid-cols-3 gap-2 sm:gap-3">
+      <a href="https://wa.me/5491176770561" target="_blank" rel="noopener noreferrer" data-sonido-btn class="btn-suave boton-inferior-medido flex-col gap-1" aria-label="Teléfono y WhatsApp">
+        <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        <span>Teléfono</span>
+      </a>
+
+      <a href="mailto:unionboquense@gmail.com" data-sonido-btn class="btn-suave boton-inferior-medido flex-col gap-1" aria-label="Correo electrónico">
+        <svg class="w-6 h-6 shrink-0 text-[#ea580c]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+        </svg>
+        <span>Correo</span>
+      </a>
+
+      <button type="button" id="btnAbrirModalFijoInferior" class="btn-naranja boton-inferior-medido flex-col gap-1 cursor-pointer">
+        <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+          <circle cx="8.5" cy="7" r="4"></circle>
+          <line x1="20" y1="8" x2="20" y2="14"></line>
+          <line x1="23" y1="11" x2="17" y2="11"></line>
+        </svg>
+        <span>Unirse / Consultar</span>
+      </button>
+    </div>
+  </footer>
+
+  <div id="modalReserva" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/55 p-3 sm:p-5 overflow-y-auto">
+    <div class="tarjeta-app caja-modal-medida max-w-4xl w-full p-6 sm:p-8 shadow-xl relative my-auto">
+      <button type="button" id="btnCerrarModal" class="absolute top-3 right-4 text-[#000000] font-extrabold leading-none cursor-pointer px-2 py-1" style="font-size: 46px;" aria-label="Cerrar">
+        &times;
+      </button>
+      <p class="subtitulo-modal font-extrabold uppercase tracking-wider mb-1">Unión Boquense • La Boca</p>
+      <h3 class="font-extrabold mb-5">Unirse / Consultas</h3>
+      <form id="formReserva" class="space-y-4">
+        <div>
+          <label class="block font-extrabold mb-1.5" for="campoNombre">Nombre y apellido</label>
+          <input type="text" id="campoNombre" name="nombre" required class="w-full bg-white border-[#7c2d12] focus:outline-none focus:border-[#ea580c]" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-extrabold mb-1.5" for="campoTelefono">Teléfono / WhatsApp</label>
+            <input type="tel" id="campoTelefono" name="telefono" required class="w-full bg-white border-[#7c2d12] focus:outline-none focus:border-[#ea580c]" />
+          </div>
+          <div>
+            <label class="block font-extrabold mb-1.5" for="campoBarrio">Barrio</label>
+            <input type="text" id="campoBarrio" name="barrio" placeholder="Ej. La Boca" class="w-full bg-white border-[#7c2d12] focus:outline-none focus:border-[#ea580c]" />
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-extrabold mb-1.5" for="campoMayorMenor">Mayor o menor de edad</label>
+            <select id="campoMayorMenor" name="mayorOMenor" class="w-full border-[#7c2d12] bg-white focus:outline-none focus:border-[#ea580c]">
+              <option value="Mayor de edad">Mayor de edad</option>
+              <option value="Menor de edad">Menor de edad</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-extrabold mb-1.5" for="campoParticipacion">Participación / Tipo</label>
+            <select id="campoParticipacion" name="participacion" class="w-full border-[#7c2d12] bg-white focus:outline-none focus:border-[#ea580c]">
+              <option value="Unirme - Coro y canto">Unirme - Coro y canto</option>
+              <option value="Unirme - Instrumentos / Ritmo">Unirme - Instrumentos / Ritmo</option>
+              <option value="Unirme - Escena / Humor / Colaborar">Unirme - Escena / Humor / Colaborar</option>
+              <option value="Consulta general / Invitación">Consulta general / Invitación</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block font-extrabold mb-1.5" for="campoMensaje">Consulta o comentario (opcional)</label>
+          <textarea id="campoMensaje" name="mensaje" rows="3" class="w-full bg-white border-[#7c2d12] focus:outline-none focus:border-[#ea580c]"></textarea>
+        </div>
+        <div id="estadoEnvio" class="font-extrabold min-h-[38px]"></div>
+        <div class="flex flex-wrap items-center justify-end gap-3 pt-2">
+          <button type="button" id="btnCancelarModal" class="btn-suave cursor-pointer">
+            Cancelar
+          </button>
+          <button type="submit" id="btnEnviarReserva" class="btn-naranja cursor-pointer">
+            Enviar
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxZysoaUvM3hZcIbogZnIt9ccs3E0VmuiLP-poa_aHoE6dQzFggBbXxTqgimCVkRDQf/exec";
+
+    let sonidoActivo = true;
+    let audioCtx = null;
+
+    function asegurarAudio() {
+      if (!sonidoActivo) return null;
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return null;
+      if (!audioCtx) audioCtx = new Ctx();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      return audioCtx;
+    }
+
+    function sonarBoton(frecuencias) {
+      try {
+        const ctx = asegurarAudio();
+        if (!ctx) return;
+        const ahora = ctx.currentTime;
+        const notas = frecuencias || [523.25, 659.25];
+        notas.forEach(function(freq, i) {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(freq, ahora + i * 0.07);
+          gain.gain.setValueAtTime(0.001, ahora + i * 0.07);
+          gain.gain.exponentialRampToValueAtTime(0.07, ahora + i * 0.07 + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.0001, ahora + i * 0.07 + 0.22);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(ahora + i * 0.07);
+          osc.stop(ahora + i * 0.07 + 0.24);
+        });
+      } catch (e) {}
+    }
+
+    function sonarPantalla() {
+      try {
+        const ctx = asegurarAudio();
+        if (!ctx) return;
+        const ahora = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(293.66, ahora);
+        osc.frequency.exponentialRampToValueAtTime(220.0, ahora + 0.11);
+        gain.gain.setValueAtTime(0.001, ahora);
+        gain.gain.exponentialRampToValueAtTime(0.04, ahora + 0.015);
+        gain.gain.exponentialRampToValueAtTime(0.0001, ahora + 0.12);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(ahora);
+        osc.stop(ahora + 0.13);
+      } catch (e) {}
+    }
+
+    function marcarBotonPulsado(el) {
+      if (!el) return;
+      el.classList.add("pulsado-activo");
+      setTimeout(function() {
+        el.classList.remove("pulsado-activo");
+      }, 900);
+    }
+
+    document.addEventListener("click", function(e) {
+      const interactivo = e.target.closest("button, a, input, select, textarea");
+      if (interactivo) {
+        if (interactivo.matches("[data-sonido-btn]")) {
+          marcarBotonPulsado(interactivo);
+          sonarBoton([493.88, 659.25]);
+        }
+        return;
+      }
+      sonarPantalla();
+    });
+
+    document.getElementById("btnToggleSonido").addEventListener("click", function(e) {
+      e.stopPropagation();
+      sonidoActivo = !sonidoActivo;
+      const span = this.querySelector("span");
+      if (span) span.textContent = sonidoActivo ? "Sonido: ON" : "Sonido: OFF";
+      this.setAttribute("aria-pressed", sonidoActivo ? "true" : "false");
+      marcarBotonPulsado(this);
+      if (sonidoActivo) sonarBoton([392.0, 523.25, 659.25]);
+    });
+
+    document.querySelectorAll("[data-toggle-panel]").forEach(function(btn) {
+      btn.addEventListener("click", function(e) {
+        e.stopPropagation();
+        const panelId = btn.getAttribute("data-toggle-panel");
+        const badgeId = btn.getAttribute("data-estado-badge");
+        const panel = document.getElementById(panelId);
+        const badge = badgeId ? document.getElementById(badgeId) : null;
+        if (!panel) return;
+        const abrir = panel.classList.contains("hidden");
+        if (abrir) {
+          panel.classList.remove("hidden");
+          panel.classList.add("texto-leido");
+          btn.classList.add("pulsado-activo");
+          btn.textContent = "Ocultar texto";
+          btn.setAttribute("aria-expanded", "true");
+          if (badge) badge.classList.remove("hidden");
+          sonarBoton([440, 554.37, 659.25]);
+        } else {
+          panel.classList.add("hidden");
+          btn.textContent = "Expandir texto";
+          btn.setAttribute("aria-expanded", "false");
+          sonarBoton([440, 349.23]);
+        }
+      });
+    });
+
+    function alternarPlano(forzarAbrir) {
+      const panelPlano = document.getElementById("panelPlanoSede");
+      const btnPlano = document.getElementById("btnTogglePlano");
+      if (!panelPlano || !btnPlano) return;
+      const abrir = typeof forzarAbrir === "boolean" ? forzarAbrir : panelPlano.classList.contains("hidden");
+      if (abrir) {
+        panelPlano.classList.remove("hidden");
+        panelPlano.classList.add("texto-leido");
+        btnPlano.classList.add("pulsado-activo");
+        btnPlano.setAttribute("aria-expanded", "true");
+        sonarBoton([523.25, 659.25, 783.99]);
+      } else {
+        panelPlano.classList.add("hidden");
+        btnPlano.setAttribute("aria-expanded", "false");
+        sonarBoton([392.0]);
+      }
+    }
+
+    document.getElementById("btnTogglePlano").addEventListener("click", function(e) {
+      e.stopPropagation();
+      alternarPlano();
+    });
+
+    document.getElementById("btnIrPlanoRedes").addEventListener("click", function(e) {
+      e.stopPropagation();
+      marcarBotonPulsado(this);
+      alternarPlano(true);
+      const sec = document.getElementById("sede");
+      if (sec) sec.scrollIntoView({ behavior: "smooth" });
+    });
+
+    let letraCancionGrande = false;
+    document.getElementById("btnTamanoLetra").addEventListener("click", function(e) {
+      e.stopPropagation();
+      letraCancionGrande = !letraCancionGrande;
+      const preLetra = document.getElementById("letraCancionActiva");
+      if (preLetra) preLetra.classList.toggle("letra-cancion-grande", letraCancionGrande);
+      this.classList.toggle("pulsado-activo", letraCancionGrande);
+      this.textContent = letraCancionGrande ? "Letra chica" : "Letra grande";
+      sonarBoton([523.25, 659.25]);
+    });
+
+    let modoEnsayoActivo = false;
+    document.getElementById("btnModoEnsayo").addEventListener("click", function(e) {
+      e.stopPropagation();
+      modoEnsayoActivo = !modoEnsayoActivo;
+      const listaTemas = document.getElementById("bloqueListaTemas");
+      const cajaLectura = document.getElementById("cajaLecturaCancion");
+      if (modoEnsayoActivo) {
+        if (listaTemas) listaTemas.classList.add("hidden");
+        if (cajaLectura) {
+          cajaLectura.classList.remove("max-h-[75vh]");
+          cajaLectura.classList.add("min-h-[75vh]");
+        }
+        this.classList.add("pulsado-activo");
+        this.textContent = "Mostrar lista de temas";
+      } else {
+        if (listaTemas) listaTemas.classList.remove("hidden");
+        if (cajaLectura) {
+          cajaLectura.classList.remove("min-h-[75vh]");
+          cajaLectura.classList.add("max-h-[75vh]");
+        }
+        this.classList.remove("pulsado-activo");
+        this.textContent = "Ampliar lector ensayo";
+      }
+      sonarBoton([587.33, 783.99]);
+    });
+
+    const CANCIONERO = [
+      {
+        id: "y-esto-que-es-verdurita",
+        titulo: "Y esto qué es ¿verdurita?",
+        autor: "Letra y música: José Di Clemente",
+        letra: `Y ESTO QUÉ ES ¿VERDURITA?
+Esto que os preguntareís
+es verdurita o es “carrota” pa´ comer…
+Los ojos van con gran afán
+detrás la roja zanahoria del querer…
+Del carnaval, recuerdo fiel
+¿quién la “carrota” comerá el cincuenta y seis?
+Y entre las chicas, de las más bonita
+es la verdurita que le causará placer.
+Y esto qué es ¿verdurita?
+es para las chicas bonitas,
+la “carrota” es para refrescarlas
+y nuestra pasión para adorarlas.
+Sigue el carnaval locamente
+haznos divertir buenamente,
+asnos que no quieren verduritas
+quieren con… quistas hacer.
+De Nardo fui hoy a comprar
+y el verdulero no hizo más que ponderar
+la verdurita que mostró
+y no era más que una “carrota” colosal.
+Mujeres vi, palidecer
+mirar con ansia la verdura angelical…
+Y hasta las viejas vi mirar con pena
+pues la edad condena hoy tan solo a recordar.
+Luego, cuando nos retiramos,
+A usted recordaremos,
+Por toda su bondad,
+Mayor felicidad…
+Letra y música de
+JOSÉ DI CLEMENTE`
+      },
+      {
+        id: "retirada",
+        titulo: "Retirada",
+        autor: "Repertorio Unión Boquense",
+        letra: `RETIRADA
+Adiós adiós nos vamos ya
+nos despedimos otra vez
+cantando así con emoción
+nos retiramos de esta reunión.
+El carnaval que Dios nos da
+es para todos en general
+a divertirse con sana fe
+y así las penas se olvidarán.
+Unión Boquense ya se aleja
+Unión Boquense ya se va
+alegrando en el camino
+al barrio y a la ciudad.
+Y viva viva el amor
+Y viva viva el carnaval
+Unión Boquense ya se aleja
+Unión Boquense ya se va
+Unión Boquense ya se aleja
+Unión Boquense ya se va
+LARA LA LARA LA LARA LA`
+      },
+      {
+        id: "uno",
+        titulo: "Uno",
+        autor: "Repertorio Unión Boquense",
+        letra: `UNO
+Uno va al mercado con 100 pesos 
+y si compra los fideos no le alcanza para el queso.
+Hoy en día nadie presta nada,
+y si te dan unos mangos 
+te los sacan a trompadas.
+Uno deja todo el sueldo en casa
+y ni alcanza pa morfar,
+ni para pagar la luz
+ni tampoco para el gas.
+Precios que se fueron a las nubes 
+día a día todo sube
+sin ninguna explicación,
+lo único que se te va aflojar
+es el pantalón.
+Si el chancho se llega a enterar
+lo que subió el jamón,
+cuando vaya pal chiquero 
+va a pedir más comisión. 
+Y cuando vas a la feria.
+yo no sé porca miseria 
+nunca te alcanza la guita,
+y se va pasando el tiempo
+y lo único que aumenta es la inflación.
+Por eso yo te digo a vos 
+capo familiar,
+acordate que una vez 
+aquí se vivió la dolche vita,
+no le hagas caso a Satanás, 
+si no también sonás.`
+      },
+      {
+        id: "popurri-el-trapito-y-la-verdurita",
+        titulo: "Popurrí El Trapito y la Verdurita",
+        autor: "Repertorio Unión Boquense",
+        letra: `POPURRI EL TRAPITO Y LA VERDURITA
+Queremos la leche, leche bien fresquita,
+porque traemos latente, pechos llenos de alegría.
+Somos del "Trapito", la agrupación risueña,
+Que siempre se empeña, en brindar ratos de animación.
+Turna qui que semu / turna i natra vota
+cu e gambe a laia / e a facha sporca.
+Un pa de mustaci / suta da pipeta,
+e purtemu in testa / in capelin, belu pichin.
+………………………………………………………………….
+¿Y esto qué es, verdurita?
+es para las chicas bonitas,
+la carrota es para refrescarla,
+y nuestra pasión para adorarla,
+sigue el carnaval locamente,
+haznos divertir buenamente
+“asnos” que no quieren verdurita,
+quieren “conquista” hacer.`
+      },
+      {
+        id: "mi-serenata-sincera",
+        titulo: "Mi Serenata Sincera",
+        autor: "Repertorio Unión Boquense",
+        letra: `MI SERENATA SINCERA
+Mi serenata sincera, te brindaré fiel Julieta,
+ven un momento aquí afuera, quiero tocarte las tengo unas dulces canciones, de inspiración delicada.
+Y en esta noche estrellada, no escuchaste al trovador.
+Fuiste reina entre las flores pero el tiempo siguió su marcha, hoy ya se corren rumores, que a vos te gustan las gardenias, rosas, claveles, tiene tu reja adornada...
+Y en esta noche estrellada, no escuchaste al trovador.
+Y en esta noche estrellada, no escuchaste al trovador.
+No esperes más flor galana, que mi paciencia yo pierda, si no me abrís la ventana, voy a mandarte a la mientras la pálida luna, sube una muestra encantada...
+Y en esta noche estrellada, no escuchaste al trovador.
+Y en esta noche estrellada, no escuchaste al trovador.
+No juegues con mi cariño, mujer de pasión tan baja, me voy y por culpa tuya, tendré que hacerme una partiré con mucha pena, pero recuerda malvada.
+Que en esta noche estrellada, no escuchaste al trovador.
+Que en esta noche estrellada, no escuchaste al trovador.`
+      },
+      {
+        id: "mistica-del-barrio-de-la-boca",
+        titulo: "Mística del Barrio de La Boca",
+        autor: "Repertorio Unión Boquense",
+        letra: `MÍSTICA DEL BARRIO DE LA BOCA
+Fue cuna de emigrantes de viejos laburantes
+de aquellos que buscando una ilusión
+surcaron por los mares con alma aventurera
+y el Riachuelo al fin los cobijó.
+Sembraron las simientes para quedarse siempre y así un cristal de razas floreció,
+a compartir a diario con gesto solidario
+el pan que a nuestra boca alimentó.
+La mística del barrio, del barrio de La Boca 
+es fuego que alimenta el corazón, 
+no importa que nos digan que no sabemos nada seguimos a Benito y Juan de Dios.
+Venimos desde el alma del viejo yotivenco
+y nada va a cambiar nuestra pasión
+porque somos los hijos del barrio de La Boca
+custodios de esta hermosa tradición.
+Lara Lara Lara Lara.....
+La mística del barrio del barrio de La Boca
+es fuego que alimenta el corazón, 
+no importa que nos digan que no sabemos nada, seguimos a Benito y Juan de Dios,
+venimos desde el alma del viejo yotivenco
+y nada va a cambiar nuestra pasión.
+Porque somos los hijos del barrio de La Boca custodios de esta hermosa tradición 
+porque somos los hijos del barrio de La Boca 
+custodios de esta hermosa tradición.
+INSTRUMENTOS
+LARARARA LARALARAR LARALARA`
+      },
+      {
+        id: "mi-barrio",
+        titulo: "Mi Barrio",
+        autor: "Repertorio Unión Boquense",
+        letra: `MI BARRIO
+La agrupación llega otra vez hasta aquí
+Para brindar un abrazo una canción
+Y al entonar lo hacemos con emoción
+Le traemos la alegría que XXXX nos lego
+porque en La Boca 
+La gente ama y desparrama su algarabía
+Vamos muchachos cantemos todos y demostremos nuestra alegría
+Este es mi barrio, barrio querido de lindas pibas llenas de amor
+Este es mi barrio es de La Boca al que Quinquela puso color.
+INTRUMENTOS
+Porque en La Boca la gente ama y desparrama su algarabía 
+Vamos muchachos cantemos todos y demostremos nuestra alegría
+Este es mi barrio, barrio querido de lindas pibas llenas de amor
+Este es mi barrio es de La Boca al que Quinquela puso color.`
+      },
+      {
+        id: "los-tenores-funi-culi-funi-cula",
+        titulo: "Los Tenores - Funí Culí, Funí Culá",
+        autor: "Repertorio Unión Boquense",
+        letra: `LOS TENORES - FUNÍ CULÍ, FUNÍ CULÁ
+Nos vamos para el corso de Barracas, se suspendió, ¡¡que lo parió!!
+Entonces decidimos ir para casa, a descansar y a chupar.
+Pero en la botella ya no había tanto fernet, que vamos a hacer.
+Juntamos unos pesitos y entre todos fuimos al almacén, a comprar fernet.
+Guarda loco no te tropecés, que no se rompa la botella de fernet.
+Vamos a cantar, vamos a chupar, vamos a cantar, vamos a bailar.
+La Comparsa Unión Boquense va a salir de carnaval, la Comparsa Unión Boquense va a salir de carnaval.
+Laraaa, lara, lara, lara, lara, lara.
+Laraaa, lara, lara, lara, lara, lara.
+Nos vamos para el corso de barracas, se suspendió, ¡¡que lo parió!!
+Entonces decidimos ir para casa, a descansar y a chupar.
+Pero en la botella ya no había tanto fernet, que vamos a hacer.
+Juntamos unos pesitos y entre todos fuimos al almacen, a comprar fernet. 
+Guarda loco no te tropecés, que no se rompa la botella de fernet.
+Vamos a cantar, vamos a chupar, vamos a cantar, vamos a bailar.
+La Comparsa Unión Boquense va a salir de carnaval, la Comparsa Unión Boquense va a salir de carnaval.`
+      },
+      {
+        id: "marcha-del-trapito",
+        titulo: "Marcha del Trapito",
+        autor: "Repertorio Unión Boquense",
+        letra: `MARCHA DEL TRAPITO
+Queremos la leche, leche bien fresquita,
+porque traemos latentes, pechos llenos de alegría.
+Somos del «Trapito», la agrupación risuena,
+que siempre se empeña en brindar ratos de animación.
+I (Bis) Queremos la leche, siempre repetimos.
+y nos dan un chupete, para poder divertirnos.
+Solo les deseamos, que se encuentren siempre
+como los dejamos en estos días de carnaval.
+Turna qui gue semu, turna i natra vota
+cu e gambe a´laia, e a facha sporca.
+Un pa de mustaci, suta da pipeta,
+e purtemu in testa, in capelin, belu pichin.
+TRADUCCIÓN AL CASTELLANO
+Otra vez volvimos / otra vez por fin / las piernas al aire / sucios de carmín.
+Un par de bigotes / bajo la nariz / en nuestra cabeza / un sombrerito chiquitín.`
+      },
+      {
+        id: "los-nenes-1",
+        titulo: "Los Nenes 1",
+        autor: "Repertorio Unión Boquense",
+        letra: `LOS NENES 1
+Unidos estamos todos el día de Carnaval
+deseándoles a los presentes
+mucha mucha felicidad.
+ 
+La barra de Suárez y Caboto
+aquí se presentará
+deseándoles a todos en general
+mucha mucha felicidad.
+ 
+Queremos a nuestro club de todo corazón
+con fe y cariño y gran amor
+y fiel al ideal que nuestra evocación
+que sea grande la ilusión.
+ 
+Por eso estamos aquí con versos y canción 
+en este día de carnaval,
+para desearles alegría y buen humor
+a la barriada en que nació.
+INSTRUMENTO
+Y LA LARA LA LA LARA LA
+ 
+Queremos a nuestro club de todo corazón
+con fe y cariño y gran amor
+y fiel al ideal que nuestra evocación
+que sea grande la ilusión.
+ 
+Por eso estamos aquí con versos y canción 
+en este día de carnaval,
+para desearles alegría y buen humor
+a la barriada en que nació.`
+      },
+      {
+        id: "el-trapito",
+        titulo: "El Trapito",
+        autor: "Repertorio Unión Boquense",
+        letra: `EL TRAPITO
+Queremos la leche, Leche,
+Leche bien fresquita,
+porque traemos latente
+pechos llenos de alegría.
+Somos del "Trapito"
+la agrupación risueña,
+Que siempre se empeña
+en brindar ratos de animación.
+I (Bis)
+Queremos la leche, siempre repetimos.
+y nos dan un chupete, para poder divertirnos.
+Solo les deseamos que se encuentren siempre como los dejamos
+en estos días de carnaval.
+Turna qui que semu
+turna i natra vota
+cu e gambe a laia
+e a facha sporca.
+Un pa de mustaci
+suta da pipeta,
+e purtemu in testa
+in capelin, belu pichin.
+Otra vez volvimos
+otra vez por fin,
+las piernas al aire
+sucios de carmin.
+Un par de bigotes
+bajo la nariz,
+en nuestra cabeza
+un sombrerito chiquitin.`
+      },
+      {
+        id: "la-verdurita",
+        titulo: "La Verdurita",
+        autor: "Repertorio Unión Boquense",
+        letra: `LA VERDURITA
+¿Y esto qué es?, preguntaré,
+es verdurita o es carrota pa comer,
+los ojos van, con gran afán
+detrás e la roja zanahoria del querer.
+Del carnaval, recuerdo fiel,
+quien la carrota comerá el 56
+y entre las chicas, es la más bonita
+es la verdurita que le causará placer.
+ESTRIBILLO
+¿Y esto qué es, verdurita?
+es para las chicas bonitas,
+la carrota es para refrescarla,
+y nuestra pasión para adorarla,
+sigue el carnaval locamente,
+haznos divertir buenamente
+“asnos” que no quieren verdurita,
+quieren “conquista” hacer.`
+      },
+      {
+        id: "descriptiva",
+        titulo: "Descriptiva",
+        autor: "Letra y música: Mario Rusos y Luis Brusone",
+        letra: `DESCRIPTIVA
+O Boca eterna la del Riachuelo
+sos nuestro barrio tradicional
+tenés escuela de alto vuelo
+con contenido espiritual.
+Tu geografía es muy sinuosa
+pues sube y baja de aquí o de allá
+eres bonita, eres graciosa
+en todo el mundo no hay otra igual.
+Tus plazas chicas y un gran museo
+y Caminito que lindo está, 
+un gran estadio para el recreo
+de multitudes que al fútbol van.
+Casas humildes todas de chapa
+multicolores que lindas son 
+patios y malvas rosas glicinas
+sueño ternura gracias y amor.
+Tu puente enorme mole de acero
+parece al cielo querer llegar
+para decirles a las estrellas
+que aquí vivimos para cantar.
+Cantina risas y algarabia
+todas las noches ruidosas son
+para tu escena telón de fondo
+fugaza y pizza y una canción.
+Letra y música
+Mario Rusos y Luis Brusone`
+      },
+      {
+        id: "cumpleanos-de-la-boca",
+        titulo: "Cumpleaños de La Boca",
+        autor: "Repertorio Unión Boquense",
+        letra: `CUMPLEAÑOS DE LA BOCA
+Hoy festeja su cumpleaños La Boca de El Riachuelo
+que fundaron con trabajo, con coraje, con empeño y pasión nuestros abuelos.
+Nuestro barrio de Emigrantes se forjó por sus desvelos, donde anclaron para siempre en los viejos conventillos sus amores y sus sueños.
+Esta es La Boca de Quinquela y Filiberto, Juan de Dios la hizo canciones y Benito las pintó, la que palpita con la mística bostera cuando juega la primera late toda la Rivera.
+Esta es La Boca de Quinquela y Filiberto, Juan de Dios la hizo canciones y Benito las pintó, con los colores de su mágica paleta con alegres pinceladas que su corazón soñó.
+Hoy tiramos festejando, la casa por la ventana, este veintitrés de agosto que está en nuestros corazones encendido de pasiones.
+Porque hoy cumple un nuevo año el barrio que los espera, están todos invitados y aunque llueva o haga frío en La Boca es primavera.
+Esta es la Boca de Quinquela y Filiberto, Juan de Dios la hizo canciones y Benito las pintó, la que palpita con la mística bostera cuando juega la primera late toda la Rivera.
+Esta es la Boca de Quinquela y Filiberto, Juan de Dios la hizo canciones y Benito las pintó, con los colores de su mágica paleta con alegres pinceladas que su corazón soñó.
+Barrio querido, Boca mía… que lo cumplas muy Feliz, Barrio querido Boca mía que lo cumplas muy Feliz.
+Que lo cumplas feliz, que lo cumplas feliz,
+que lo cumplas La Boca, que lo cumplas feliz.`
+      },
+      {
+        id: "critica",
+        titulo: "Crítica",
+        autor: "Repertorio Unión Boquense",
+        letra: `CRÍTICA
+Bajo las luces estamos nuevamente
+tras muchos años de ausencia y de silencio, pero traemos nuestra alegría, mucho entusiasmo y el corazón contento.
+Somos muchachos del barrio de La Boca que en esta esquina queremos ofrendar, lindas canciones, música loca que les alegre el carnaval.
+Los nenes de Suárez y Caboto
+somos nosotros, somos nosotros,
+pintados de payaso y fantasía
+les contagiamos nuestra alegría.
+Los nenes de Suárez y Caboto 
+sensacionales somos nosotros,
+muñecos del eterno carnaval
+que jamás en La Boca faltarán.
+Lara Lara laralala`
+      },
+      {
+        id: "cancion-de-la-amistad",
+        titulo: "Canción de la Amistad",
+        autor: "Repertorio Unión Boquense",
+        letra: `CANCIÓN DE LA AMISTAD
+Estamos todos no falta nadie
+hoy es un día fenomenal,
+pues festejamos ruidosamente
+la fiesta grande de la amistad.
+Este es mi barrio, el de La Boca
+que suerte loca pertenecer,
+a este barrio, a esta gente
+y a los presentes agradecer.
+Ya todo el coro juiciosamente
+se apresta pronto a vocalizar,
+para alegría de los presentes
+su lindo canto a entonar.
+O vieja Boca tú eres mi vida
+y en tus casitas de lata y zinc,
+cantemos todos de noche y día
+o vieja Boca por ti vivir.
+Para el que llega a este suelo
+con la esperanza de olvidar,
+tu rara magia le dan consuelo
+y en dos minutos feliz están.
+O vieja Boca tú eres mi vida
+y en tu casita de lata y zinc,
+cantemos todos de noche y día 
+o vieja Boca por ti vivir.`
+      },
+      {
+        id: "cancion-de-calle",
+        titulo: "Canción de Calle",
+        autor: "Repertorio Unión Boquense",
+        letra: `CANCIÓN DE CALLE
+La comparsa Unión Boquense
+va a salir en carnaval,
+alegrando con sus canciones
+al barrio y a la ciudad.
+Estaremos en los corsos
+con mucha gracia y con fervor,
+somos del barrio de La Boca
+y lo llevamos en el corazón.
+Unión Boquense tiene ritmo y alegría 
+Unión boquense es respeto y amistad,
+la gente viene a la comparsa a
+divertirse y a desfilar en carnaval.
+Tararararara  Tararara........`
+      },
+      {
+        id: "a-que-si",
+        titulo: "A que Sí",
+        autor: "Repertorio Unión Boquense",
+        letra: `A QUE SÍ
+A que sí, a que sí, a que sí
+a que sí que les vamos a cantar,
+las canciones del barrio Boquense
+las que nunca podrán olvidar.
+Ya verán, ya verán, ya verán,
+ya verán que les van a gustar,
+sentirán que se pianta la mufa
+y las penas muy pronto se van.
+Si tiene frio o hace calor,
+si tiene chucho, o un gran dolor
+vengase al barrio de la Ribera
+que aquí lo espera con todo amor
+Venganse todos, vengan nomás
+traigan al nono, también la abuela
+¡¡Venganse toda la parentela
+que Tarantela vamos a bailar!!
+Lara La Lara La larala`
+      },
+      {
+        id: "bar-roma",
+        titulo: "Bar Roma",
+        autor: "Repertorio Unión Boquense",
+        letra: `BAR ROMA
+Llegaron ya, ya están aquí, los de este barrio tan gentil, ya están aquí llegaron ya, para brindarnos su emoción.
+ 
+Ya no se irán se quedarán, y ofrecerán al recordar, a los que antaño con amor y gratitud lucharon siempre por triunfar.
+ 
+Esta es la peña amigos del bar Roma
+que con sus trinas quiere homenajear,
+Café el Trapito, Paris y Yacarino y tantos
+otros que ya nunca volverán.
+ 
+También queremos brindarles un recuerdo a Espadavequia, Banchero y el Tunín, que con sus noches de fugazza y de cantina nos ofrecieron su Festín.
+ 
+También queremos brindarles un recuerdo a Castronuovo, Parodi y alguien más,
+que con sus versos legaron la alegría, que quedará para la prosperidad.
+ 
+No olviden nunca que en el Barrio de la Boca,
+fiel a su estilo siempre tan tradicional,
+y Unión Boquense con todos los vecinos
+festejaremos el Carnaval.`
+      },
+      {
+        id: "popurri-de-infantiles",
+        titulo: "Popurrí de Infantiles",
+        autor: "Repertorio Unión Boquense (Cancionero popular)",
+        letra: `POPURRÍ DE INFANTILES
+Apaga luz, Mariluz,
+apaga luz, que ya no puedo dormir con tanta luz.
+Los borrachos en el cementerio juegan al mus.
+
+Tengo una vaca lechera,
+no es una vaca cualquiera,
+me da leche merengada,
+¡ay, qué vaca tan salada!
+
+Apaga luz, Mariluz,
+apaga luz, que ya no puedo dormir con tanta luz.
+Los borrachos en el cementerio juegan al mus.
+
+Dos y dos son cuatro,
+cuatro y dos son seis,
+seis y dos son ocho,
+y ocho, dieciséis,
+ocho, veinticuatro,
+y ocho, treinta y dos.
+Ánima bendita, me arrodillo en vos.
+
+Apaga luz, Mariluz,
+apaga luz, que ya no puedo dormir con tanta luz.
+Los borrachos en el cementerio juegan al mus.
+
+Sobre el puente de Avignon
+todos bailan, todos bailan.
+Sobre el puente de Avignon
+todos bailan y yo también.
+Hacen así, así las lavanderas,
+hacen así, así me gusta a mí.
+
+Sobre el puente de Avignon
+todos bailan, todos bailan.
+Sobre el puente de Avignon
+todos bailan y yo también.
+Hacen así, así las planchadoras,
+hacen así, así me gusta a mí.
+
+Apaga luz, Mariluz,
+apaga luz, que ya no puedo dormir con tanta luz.
+Los borrachos en el cementerio juegan al mus.
+
+Arroz con leche, me quiero casar
+con una señorita de San Nicolás,
+que sepa coser, que sepa bordar,
+que sepa abrir la puerta para ir a jugar.
+
+Apaga luz, Mariluz,
+apaga luz, que ya no puedo dormir con tanta luz.
+Los borrachos en el cementerio juegan al mus.
+
+Apaga luz, Mariluz...`
+      }
+    ];
+
+    let cancionActivaId = CANCIONERO[0].id;
+    let filtroTexto = "";
+
+    function obtenerCancionesFiltradas() {
+      const q = filtroTexto.trim().toLowerCase();
+      if (!q) return CANCIONERO;
+      return CANCIONERO.filter(function(c) {
+        return (
+          c.titulo.toLowerCase().indexOf(q) !== -1 ||
+          c.autor.toLowerCase().indexOf(q) !== -1 ||
+          c.letra.toLowerCase().indexOf(q) !== -1
+        );
+      });
+    }
+
+    function renderCancionero() {
+      const filtradas = obtenerCancionesFiltradas();
+      const listaEl = document.getElementById("listaCanciones");
+      const contadorEl = document.getElementById("contadorCanciones");
+      contadorEl.textContent = filtradas.length + " / " + CANCIONERO.length;
+
+      listaEl.innerHTML = "";
+      if (filtradas.length === 0) {
+        listaEl.innerHTML = '<p class="text-[#000000] p-3">No se encontraron canciones con ese filtro.</p>';
+        return;
+      }
+
+      if (!filtradas.some(function(c) { return c.id === cancionActivaId; })) {
+        cancionActivaId = filtradas[0].id;
+      }
+
+      filtradas.forEach(function(cancion, idx) {
+        const activa = cancion.id === cancionActivaId;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className =
+          "w-full text-left px-5 py-4 rounded-2xl border-3 transition cursor-pointer flex items-center justify-between gap-4 " +
+          (activa
+            ? "bg-[#ea580c] text-white border-[#7c2d12] font-extrabold"
+            : "bg-white hover:bg-[#ffedd5] text-[#000000] border-[#fed7aa] font-bold");
+        btn.innerHTML =
+          '<span class="truncate ' + (activa ? "text-white" : "text-[#000000]") + '" style="font-size: 38px; line-height: 1.25;">' + (idx + 1) + ". " + cancion.titulo + "</span>" +
+          '<span class="font-extrabold shrink-0 ' + (activa ? "text-white" : "text-[#000000]") + '" style="font-size: 26px;">VER</span>';
+        btn.addEventListener("click", function(ev) {
+          ev.stopPropagation();
+          cancionActivaId = cancion.id;
+          renderCancionero();
+          marcarBotonPulsado(btn);
+          sonarBoton([523.25, 659.25]);
+        });
+        listaEl.appendChild(btn);
+      });
+
+      const actual = CANCIONERO.find(function(c) { return c.id === cancionActivaId; }) || filtradas[0];
+      document.getElementById("tituloCancionActiva").textContent = actual.titulo;
+      document.getElementById("autorCancionActiva").textContent = actual.autor;
+      document.getElementById("letraCancionActiva").textContent = actual.letra;
+    }
+
+    function mostrarAvisoCancion(texto) {
+      const aviso = document.getElementById("avisoCancion");
+      aviso.textContent = texto;
+      setTimeout(function() {
+        if (aviso.textContent === texto) aviso.textContent = "";
+      }, 2500);
+    }
+
+    function escaparPdfTexto(str) {
+      const normalizado = String(str || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^\x20-\x7E]/g, " ");
+      return normalizado.replace(/\\/g, "\\\\").replace(/\(/g, "\\(").replace(/\)/g, "\\)");
+    }
+
+    function envolverLineasPdf(texto, maxChars) {
+      const resultado = [];
+      const parrafos = String(texto || "").split(/\r?\n/);
+      parrafos.forEach(function(p) {
+        if (!p.trim()) {
+          resultado.push("");
+          return;
+        }
+        const palabras = p.split(/\s+/);
+        let linea = "";
+        palabras.forEach(function(pal) {
+          const prueba = linea ? linea + " " + pal : pal;
+          if (prueba.length > maxChars) {
+            if (linea) resultado.push(linea);
+            linea = pal;
+          } else {
+            linea = prueba;
+          }
+        });
+        if (linea) resultado.push(linea);
+      });
+      return resultado;
+    }
+
+    function crearBlobPdfCancion(titulo, autor, letra) {
+      const pageW = 595;
+      const pageH = 842;
+      const marginX = 48;
+      const topY = 790;
+      const bottomY = 55;
+      const lineHeight = 16;
+
+      const lineas = [];
+      lineas.push({ text: "UNION BOQUENSE - CANCIONERO", size: 11, bold: true });
+      lineas.push({ text: titulo, size: 16, bold: true });
+      lineas.push({ text: autor, size: 11, bold: false });
+      lineas.push({ text: "", size: 12, bold: false });
+
+      envolverLineasPdf(letra, 72).forEach(function(l) {
+        lineas.push({ text: l, size: 12, bold: false });
+      });
+
+      const paginasLineas = [];
+      let actual = [];
+      let y = topY;
+
+      lineas.forEach(function(item) {
+        const step = item.size === 16 ? 24 : lineHeight;
+        if (y - step < bottomY) {
+          paginasLineas.push(actual);
+          actual = [];
+          y = topY;
+        }
+        actual.push({ text: item.text, size: item.size, bold: item.bold, y: y });
+        y -= step;
+      });
+      if (actual.length > 0 || paginasLineas.length === 0) {
+        paginasLineas.push(actual);
+      }
+
+      const objects = [];
+      const catalogId = 1;
+      const pagesId = 2;
+      const fontRegularId = 3;
+      const fontBoldId = 4;
+      let nextId = 5;
+
+      const pageIds = [];
+      const pageStreams = [];
+
+      paginasLineas.forEach(function(lines) {
+        const pageId = nextId++;
+        const contentId = nextId++;
+        pageIds.push(pageId);
+
+        let stream = "BT\n";
+        lines.forEach(function(ln) {
+          const fontRef = ln.bold ? "/F2" : "/F1";
+          stream += fontRef + " " + ln.size + " Tf\n";
+          stream += "1 0 0 1 " + marginX + " " + ln.y + " Tm\n";
+          stream += "(" + escaparPdfTexto(ln.text) + ") Tj\n";
+        });
+        stream += "ET\n";
+        pageStreams.push({ id: contentId, stream: stream });
+      });
+
+      objects.push(catalogId + " 0 obj\n<< /Type /Catalog /Pages " + pagesId + " 0 R >>\nendobj\n");
+      objects.push(pagesId + " 0 obj\n<< /Type /Pages /Kids [" + pageIds.map(function(id) { return id + " 0 R"; }).join(" ") + "] /Count " + pageIds.length + " >>\nendobj\n");
+      objects.push(fontRegularId + " 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>\nendobj\n");
+      objects.push(fontBoldId + " 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>\nendobj\n");
+
+      for (let i = 0; i < pageIds.length; i++) {
+        const pId = pageIds[i];
+        const cObj = pageStreams[i];
+        objects.push(
+          pId + " 0 obj\n<< /Type /Page /Parent " + pagesId + " 0 R /MediaBox [0 0 " + pageW + " " + pageH + "] /Resources << /Font << /F1 " + fontRegularId + " 0 R /F2 " + fontBoldId + " 0 R >> >> /Contents " + cObj.id + " 0 R >>\nendobj\n"
+        );
+        objects.push(
+          cObj.id + " 0 obj\n<< /Length " + cObj.stream.length + " >>\nstream\n" + cObj.stream + "endstream\nendobj\n"
+        );
+      }
+
+      let pdf = "%PDF-1.4\n";
+      const offsets = [0];
+      objects.forEach(function(obj) {
+        offsets.push(pdf.length);
+        pdf += obj;
+      });
+
+      const xrefStart = pdf.length;
+      pdf += "xref\n0 " + (objects.length + 1) + "\n";
+      pdf += "0000000000 65535 f \n";
+      for (let j = 1; j <= objects.length; j++) {
+        pdf += String(offsets[j]).padStart(10, "0") + " 00000 n \n";
+      }
+      pdf += "trailer\n<< /Size " + (objects.length + 1) + " /Root " + catalogId + " 0 R >>\nstartxref\n" + xrefStart + "\n%%EOF";
+
+      return new Blob([pdf], { type: "application/pdf" });
+    }
+
+    document.getElementById("buscarCancion").addEventListener("input", function(e) {
+      filtroTexto = e.target.value || "";
+      renderCancionero();
+    });
+
+    document.getElementById("btnCopiarLetra").addEventListener("click", function(e) {
+      e.stopPropagation();
+      marcarBotonPulsado(this);
+      const texto = document.getElementById("letraCancionActiva").textContent || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(texto).then(function() {
+          mostrarAvisoCancion("Letra copiada.");
+          sonarBoton([587.33, 783.99]);
+        }).catch(function() {
+          mostrarAvisoCancion("Seleccioná y copiá la letra.");
+        });
+      } else {
+        mostrarAvisoCancion("Seleccioná y copiá la letra.");
+      }
+    });
+
+    document.getElementById("btnDescargarLetra").addEventListener("click", function(e) {
+      e.stopPropagation();
+      marcarBotonPulsado(this);
+      const titulo = document.getElementById("tituloCancionActiva").textContent || "cancion";
+      const autor = document.getElementById("autorCancionActiva").textContent || "";
+      const letra = document.getElementById("letraCancionActiva").textContent || "";
+      const nombreArchivo = titulo.toLowerCase().replace(/[^a-z0-9]+/gi, "_").replace(/^_|_$/g, "") + ".pdf";
+      const blob = crearBlobPdfCancion(titulo, autor, letra);
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = nombreArchivo;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      mostrarAvisoCancion("Descargado: " + nombreArchivo);
+      sonarBoton([587.33, 783.99]);
+    });
+
+    const modal = document.getElementById("modalReserva");
+    function abrirModal(origen) {
+      document.getElementById("estadoEnvio").textContent = "";
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      marcarBotonPulsado(origen);
+      sonarBoton([440, 587.33]);
+    }
+    function cerrarModal() {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      sonarBoton([392.0]);
+    }
+
+    document.getElementById("btnAbrirModalSuperior").addEventListener("click", function(e) {
+      e.stopPropagation();
+      abrirModal(this);
+    });
+    document.getElementById("btnAbrirModalSeccion").addEventListener("click", function(e) {
+      e.stopPropagation();
+      abrirModal(this);
+    });
+    document.getElementById("btnAbrirModalFijoInferior").addEventListener("click", function(e) {
+      e.stopPropagation();
+      abrirModal(this);
+    });
+    document.getElementById("btnCerrarModal").addEventListener("click", function(e) {
+      e.stopPropagation();
+      cerrarModal();
+    });
+    document.getElementById("btnCancelarModal").addEventListener("click", function(e) {
+      e.stopPropagation();
+      cerrarModal();
+    });
+    modal.addEventListener("click", function(e) {
+      if (e.target === modal) cerrarModal();
+    });
+
+    document.getElementById("formReserva").addEventListener("submit", function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const estado = document.getElementById("estadoEnvio");
+      const btnEnviar = document.getElementById("btnEnviarReserva");
+      marcarBotonPulsado(btnEnviar);
+
+      const payload = {
+        nombre: document.getElementById("campoNombre").value.trim(),
+        telefono: document.getElementById("campoTelefono").value.trim(),
+        barrio: document.getElementById("campoBarrio").value.trim(),
+        mayorOMenor: document.getElementById("campoMayorMenor").value,
+        participacion: document.getElementById("campoParticipacion").value,
+        mensaje: document.getElementById("campoMensaje").value.trim()
+      };
+
+      if (!payload.nombre && !payload.telefono) {
+        estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+        estado.textContent = "Completá tu nombre y teléfono/WhatsApp.";
+        return;
+      }
+
+      btnEnviar.disabled = true;
+      btnEnviar.textContent = "Enviando...";
+      estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+      estado.textContent = "Registrando envío...";
+
+      if (window.google && google.script && google.script.run) {
+        google.script.run
+          .withSuccessHandler(function(res) {
+            btnEnviar.disabled = false;
+            btnEnviar.textContent = "Enviar";
+            if (res && res.ok) {
+              if (res.correoEnviado) {
+                estado.className = "font-extrabold text-[#15803d] min-h-[38px]";
+                estado.textContent = "¡Listo! Felicidades... Quedó registrado y se lo vamos a enviar con una paloma a Unión Boquense ";
+                sonarBoton([523.25, 659.25, 783.99]);
+              } else {
+                estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+                estado.textContent = "Se guardó en la planilla, pero no se pudo enviar el correo" + (res.errorCorreo ? ": " + res.errorCorreo : ".");
+              }
+              document.getElementById("formReserva").reset();
+            } else {
+              estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+              estado.textContent = (res && res.error) || "No se pudo guardar el envío.";
+            }
+          })
+          .withFailureHandler(function(err) {
+            btnEnviar.disabled = false;
+            btnEnviar.textContent = "Enviar";
+            estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+            estado.textContent = "Error al enviar: " + (err && err.message ? err.message : err);
+          })
+          .guardarReserva(payload);
+      } else if (APPS_SCRIPT_URL) {
+        const cuerpo = new URLSearchParams(payload);
+        fetch(APPS_SCRIPT_URL, {
+          method: "POST",
+          body: cuerpo
+        })
+          .then(function(resp) { return resp.text(); })
+          .then(function(txt) {
+            let res = null;
+            try { res = JSON.parse(txt); } catch (e) { res = { ok: true, correoEnviado: true }; }
+            btnEnviar.disabled = false;
+            btnEnviar.textContent = "Enviar";
+            if (res && res.ok !== false) {
+              estado.className = "font-extrabold text-[#15803d] min-h-[38px]";
+              estado.textContent = "¡Listo! Felicidades... Quedó registrado y se lo vamos a enviar con una paloma a Unión Boquense ";
+              sonarBoton([523.25, 659.25, 783.99]);
+              document.getElementById("formReserva").reset();
+            } else {
+              estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+              estado.textContent = (res && res.error) || "No se pudo guardar el envío.";
+            }
+          })
+          .catch(function(err) {
+            btnEnviar.disabled = false;
+            btnEnviar.textContent = "Enviar";
+            estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+            estado.textContent = "Error al enviar: " + (err && err.message ? err.message : err);
+          });
+      } else {
+        btnEnviar.disabled = false;
+        btnEnviar.textContent = "Enviar";
+        estado.className = "font-extrabold text-[#000000] min-h-[38px]";
+        estado.textContent = "Formulario listo (sin URL configurada).";
+      }
+    });
+
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./service-worker.js").catch(function(err) {
+          console.error("Error al registrar Service Worker:", err);
+        });
+      });
+    }
+
+    renderCancionero();
+  </script>
+</body>
+</html>

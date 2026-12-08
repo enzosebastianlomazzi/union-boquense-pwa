@@ -1,0 +1,32 @@
+{
+  "name": "Unión Boquense — Cancionero y Agrupación",
+  "short_name": "Unión Boquense",
+  "description": "Agrupación humorística, coral y musical de La Boca. Cancionero para ensayos, orígenes, sede y contacto.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fffbf5",
+  "theme_color": "#ea580c",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
